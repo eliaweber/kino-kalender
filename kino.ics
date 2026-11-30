@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:04a4734e5f462431593200023d22d391dd91558b@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261130T164500Z
 DTEND:20261130T182800Z
 SUMMARY:Wie Verhext
@@ -30,7 +30,7 @@ URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
 END:VEVENT
 BEGIN:VEVENT
 UID:14959ede95c4dd338a466f55a46f5608505202d2@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261130T190000Z
 DTEND:20261130T213900Z
 SUMMARY:The Hunger Games: Sunrise on the Reaping
@@ -49,7 +49,7 @@ URL:https://www.kinoevent.ch/detail/125216/The%20Hunger%20Games%3A%20Sunris
 END:VEVENT
 BEGIN:VEVENT
 UID:ca4eca14c5bddad04517af3050365f743b71f8d6@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261130T191500Z
 DTEND:20261130T210500Z
 SUMMARY:Alte Liebe
@@ -67,7 +67,7 @@ URL:https://www.kinoevent.ch/detail/127787/Alte%20Liebe
 END:VEVENT
 BEGIN:VEVENT
 UID:0d404b581e4d03439a17b0275ce98e590d59b2cb@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261201T140000Z
 DTEND:20261201T154800Z
 SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
@@ -89,7 +89,7 @@ URL:https://www.kinoevent.ch/detail/132761/Lieblingsmenschen%20-%20Die%20au
 END:VEVENT
 BEGIN:VEVENT
 UID:990b0b7768635c0a8d7c6a92593e86471f6846c8@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261201T161500Z
 DTEND:20261201T175800Z
 SUMMARY:Wie Verhext
@@ -108,7 +108,7 @@ URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
 END:VEVENT
 BEGIN:VEVENT
 UID:4cd908d038fb3f043d6e623845d60c9affffc185@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261201T183000Z
 DTEND:20261201T212000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Der Nussknacker
@@ -127,26 +127,27 @@ URL:https://www.kinoevent.ch/detail/93864/RBO%20Live%202026-27%3A%20The%20R
 END:VEVENT
 BEGIN:VEVENT
 UID:adfbf1d6f3749bc48f43cd3aa0f9f07f5ea98305@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261201T191500Z
 DTEND:20261201T210800Z
 SUMMARY:FROM INSIDE OUT – Die Architektur von Peter Zumthor
 LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 10 (
- belastende Szenen) · 113 Min.\nPeter Zumthor und Wim Wenders in einem Fil
- m von Wim Wenders\n\nWim Wenders begleitet Peter Zumthor: vom gemeinsamen 
- Kurzfilm bis zu zwei großen Bauvorhaben – Fondation Beyeler in Riehen u
- nd das Los Angeles County Museum of Art.\n\nTickets: https://iframe.ticket
- shop.kinoevent.ch/landingpage?center=80000000014ACVDDAK&page=seatingplan&l
- anguage=de&FilmID=B2320000012ACVDDAK&performance=ABC70000023ACVDDAK\nFilmi
- nfo: https://www.kinoevent.ch/detail/120457/FROM%20INSIDE%20OUT%20%E2%80%9
- 3%20Die%20Architektur%20von%20Peter%20Zumthor
+DESCRIPTION:Filmreihe: Sonntags-Matinées\nOrt: Schlosskino\nSprache/Versio
+ n: Deutsch gesprochen\nFSK 10 (belastende Szenen) · 113 Min.\nPeter Zumth
+ or und Wim Wenders in einem Film von Wim Wenders\n\nWim Wenders begleitet 
+ Peter Zumthor: vom gemeinsamen Kurzfilm bis zu zwei großen Bauvorhaben 
+ – Fondation Beyeler in Riehen und das Los Angeles County Museum of Art.\
+ n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=8000
+ 0000014ACVDDAK&page=seatingplan&language=de&FilmID=B2320000012ACVDDAK&perf
+ ormance=ABC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/1204
+ 57/FROM%20INSIDE%20OUT%20%E2%80%93%20Die%20Architektur%20von%20Peter%20Zum
+ thor
 URL:https://www.kinoevent.ch/detail/120457/FROM%20INSIDE%20OUT%20%E2%80%93%
  20Die%20Architektur%20von%20Peter%20Zumthor
 END:VEVENT
 BEGIN:VEVENT
 UID:176b7f9daf6d0907dfe684a896f9f57c3dff67eb@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261202T123000Z
 DTEND:20261202T143000Z
 SUMMARY:Dä Rägebogefisch
@@ -165,7 +166,7 @@ URL:https://www.kinoevent.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
 END:VEVENT
 BEGIN:VEVENT
 UID:0c0e35d61663a111f637d5df703dc8823cb83dad@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261202T130000Z
 DTEND:20261202T141700Z
 SUMMARY:Der Frechste Troll der Welt
@@ -184,7 +185,7 @@ URL:https://www.kinoevent.ch/detail/127797/Der%20Frechste%20Troll%20der%20W
 END:VEVENT
 BEGIN:VEVENT
 UID:a00934d6af6b421b5e3380326e6db0ff8f21cc05@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261202T143000Z
 DTEND:20261202T161300Z
 SUMMARY:Wie Verhext
@@ -203,7 +204,7 @@ URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
 END:VEVENT
 BEGIN:VEVENT
 UID:b99fd45addfa512ab689eee7dd1c317d5cd55a13@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261202T144500Z
 DTEND:20261202T160400Z
 SUMMARY:Shaun das Schaf - Spuk im Kürbisfeld
@@ -222,7 +223,7 @@ URL:https://www.kinoevent.ch/detail/125190/Shaun%20das%20Schaf%20-%20Spuk%2
 END:VEVENT
 BEGIN:VEVENT
 UID:d1f86800b6e91e8f920a67051daf281afbf29662@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261202T164500Z
 DTEND:20261202T183200Z
 SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
@@ -244,26 +245,27 @@ URL:https://www.kinoevent.ch/detail/128122/Lieblingsmenschen%20-%20Die%20au
 END:VEVENT
 BEGIN:VEVENT
 UID:6c50cc0f7e6fba3820b758fe50c0b62f90b69f0f@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261202T170000Z
 DTEND:20261202T185300Z
 SUMMARY:FROM INSIDE OUT – Die Architektur von Peter Zumthor
 LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 10 (
- belastende Szenen) · 113 Min.\nPeter Zumthor und Wim Wenders in einem Fil
- m von Wim Wenders\n\nWim Wenders begleitet Peter Zumthor: vom gemeinsamen 
- Kurzfilm bis zu zwei großen Bauvorhaben – Fondation Beyeler in Riehen u
- nd das Los Angeles County Museum of Art.\n\nTickets: https://iframe.ticket
- shop.kinoevent.ch/landingpage?center=80000000014ACVDDAK&page=seatingplan&l
- anguage=de&FilmID=B2320000012ACVDDAK&performance=DBC70000023ACVDDAK\nFilmi
- nfo: https://www.kinoevent.ch/detail/120457/FROM%20INSIDE%20OUT%20%E2%80%9
- 3%20Die%20Architektur%20von%20Peter%20Zumthor
+DESCRIPTION:Filmreihe: Sonntags-Matinées\nOrt: Schlosskino\nSprache/Versio
+ n: Deutsch gesprochen\nFSK 10 (belastende Szenen) · 113 Min.\nPeter Zumth
+ or und Wim Wenders in einem Film von Wim Wenders\n\nWim Wenders begleitet 
+ Peter Zumthor: vom gemeinsamen Kurzfilm bis zu zwei großen Bauvorhaben 
+ – Fondation Beyeler in Riehen und das Los Angeles County Museum of Art.\
+ n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=8000
+ 0000014ACVDDAK&page=seatingplan&language=de&FilmID=B2320000012ACVDDAK&perf
+ ormance=DBC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/1204
+ 57/FROM%20INSIDE%20OUT%20%E2%80%93%20Die%20Architektur%20von%20Peter%20Zum
+ thor
 URL:https://www.kinoevent.ch/detail/120457/FROM%20INSIDE%20OUT%20%E2%80%93%
  20Die%20Architektur%20von%20Peter%20Zumthor
 END:VEVENT
 BEGIN:VEVENT
 UID:0704ba707a26baf4b2e9ef1d010a870465c1536f@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261202T191500Z
 DTEND:20261202T210700Z
 SUMMARY:Sakrifica
@@ -281,7 +283,7 @@ URL:https://www.kinoevent.ch/detail/133030/Sakrifica
 END:VEVENT
 BEGIN:VEVENT
 UID:2d8dd889ca9411f70e884a7d1724dc41707d64af@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261202T191500Z
 DTEND:20261202T212300Z
 SUMMARY:I Play Rocky
@@ -297,8 +299,370 @@ DESCRIPTION:Ort: Schlosskino\nFSK 12 (Selbstschädigung\, Verletzung) · 12
 URL:https://www.kinoevent.ch/detail/130277/I%20Play%20Rocky
 END:VEVENT
 BEGIN:VEVENT
+UID:a3e7be7aac854b69dd9fb28522bc2dd39745e955@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261203T190000Z
+DTEND:20261203T213900Z
+SUMMARY:Die Tribute von Panem - Sunrise on the Reaping
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 12 (Gewalt\, Bedrohung) · 159 Min.\nJoseph Zada\, Whitney Peak und Mcke
+ nna Grace in einem Film von Francis Lawrence\n\n24 Jahre vor Katniss wird 
+ Haymitch Abernathy aus Distrikt 12 für die 50. Hungerspiele ausgewählt u
+ nd muss seine Familie und seine große Liebe zurücklassen. Im Kapitol erk
+ ennt er die Macht\, die hinter den Spielen steckt.\n\nTickets: https://ifr
+ ame.ticketshop.kinoevent.ch/landingpage?center=70000000014ACVDDAK&page=sea
+ tingplan&language=de&FilmID=F2320000012ACVDDAK&performance=4CC70000023ACVD
+ DAK\nFilminfo: https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%
+ 20Panem%20-%20Sunrise%20on%20the%20Reaping
+URL:https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%20Panem%20-%
+ 20Sunrise%20on%20the%20Reaping
+END:VEVENT
+BEGIN:VEVENT
+UID:26e7fbf5962d05ee4a5815c59177a76c51fd53a9@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261203T191500Z
+DTEND:20261203T212300Z
+SUMMARY:I Play Rocky
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nFSK 12 (Selbstschädigung\, Verletzung) · 12
+ 8 Min.\nAnthony Ippolito\, Matt Dillon und AnnaSophia Robb in einem Film v
+ on Peter Farrelly\n\nNew York\, 1970er: Der erfolglose Schauspieler Sylves
+ ter Stallone sucht verzweifelt nach beruflichen Chancen. Ein Boxkampf zwis
+ chen Muhammad Ali und Chuck Wepner inspiriert ihn zu einem Drehbuch über 
+ einen Außenseiter\,…\n\nTickets: https://iframe.ticketshop.kinoevent.ch
+ /landingpage?center=80000000014ACVDDAK&page=seatingplan&language=de&FilmID
+ =53320000012ACVDDAK&performance=5DC70000023ACVDDAK\nFilminfo: https://www.
+ kinoevent.ch/detail/979/I%20Play%20Rocky
+URL:https://www.kinoevent.ch/detail/979/I%20Play%20Rocky
+END:VEVENT
+BEGIN:VEVENT
+UID:aa5fbb858fe1e71c08e4d390e3c971e1aa39d447@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261204T164500Z
+DTEND:20261204T182800Z
+SUMMARY:Wie Verhext
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 6 (Bedrohung\, belastende Szenen) · 103 Min.\nHailee Steinfeld\, Rashid
+ a Jones und Jodie Foster in einem Film von Fawn Veerasunthorn\, Jason Hand
+ \, Josie Trinidad\n\nDie 16-jährige Billie fühlt sich unverstanden. Als 
+ sie magische Kräfte entdeckt\, verlässt sie ihre Heimat und gelangt in e
+ ine Welt der Hexen und Zauberer. Ihre Mutter Alice folgt ihr und muss alte
+  Familiengeheimnisse…\n\nTickets: https://iframe.ticketshop.kinoevent.ch
+ /landingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID
+ =43320000012ACVDDAK&performance=6CC70000023ACVDDAK\nFilminfo: https://www.
+ kinoevent.ch/detail/125221/Wie%20Verhext
+URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:b9c9ac36796eab2ec52ffca1d65986f78aabe30c@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261204T190000Z
+DTEND:20261204T213900Z
+SUMMARY:Die Tribute von Panem - Sunrise on the Reaping
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 12 (Gewalt\, Bedrohung) · 159 Min.\nJoseph Zada\, Whitney Peak und Mcke
+ nna Grace in einem Film von Francis Lawrence\n\n24 Jahre vor Katniss wird 
+ Haymitch Abernathy aus Distrikt 12 für die 50. Hungerspiele ausgewählt u
+ nd muss seine Familie und seine große Liebe zurücklassen. Im Kapitol erk
+ ennt er die Macht\, die hinter den Spielen steckt.\n\nTickets: https://ifr
+ ame.ticketshop.kinoevent.ch/landingpage?center=70000000014ACVDDAK&page=sea
+ tingplan&language=de&FilmID=F2320000012ACVDDAK&performance=5CC70000023ACVD
+ DAK\nFilminfo: https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%
+ 20Panem%20-%20Sunrise%20on%20the%20Reaping
+URL:https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%20Panem%20-%
+ 20Sunrise%20on%20the%20Reaping
+END:VEVENT
+BEGIN:VEVENT
+UID:b9b6eb67ee6d711f94a6545cb1b736f33b5d3480@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261204T191500Z
+DTEND:20261204T211000Z
+SUMMARY:Ebenezer - Eine Weihnachtsgeschichte
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 12 (
+ Bedrohung\, belastende Themen) · 115 Min.\nJohnny Depp\, Rupert Grint und
+  Daisy Ridley in einem Film von Ti West\n\nDer geizige Ebenezer Scrooge wi
+ rd in der Weihnachtsnacht von drei Geistern heimgesucht\, die ihm Vergange
+ nheit\, Gegenwart und Zukunft zeigen und ihn zwingen\, sein Leben zu über
+ denken.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?cen
+ ter=80000000014ACVDDAK&page=seatingplan&language=de&FilmID=B3320000012ACVD
+ DAK&performance=6DC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/det
+ ail/125209/Ebenezer%20-%20Eine%20Weihnachtsgeschichte
+URL:https://www.kinoevent.ch/detail/125209/Ebenezer%20-%20Eine%20Weihnachts
+ geschichte
+END:VEVENT
+BEGIN:VEVENT
+UID:56373949de39a117d5b314e98bd1ea6f97d18a34@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261205T100000Z
+DTEND:20261205T111900Z
+SUMMARY:Shaun das Schaf - Spuk im Kürbisfeld
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 0 · 79 Min.\nJustin Fletcher\, John Sparkes und Nina Sosanya in einem F
+ ilm von Steve Cox\, Matthew Walker\n\nShauns Halloween-Pläne geraten durc
+ heinander\, als der Farmer das Kürbisbeet zerstört. Seine Rettungsversuc
+ he lösen Chaos aus: Der Farmer verschwindet\, ein haariges Wesen taucht a
+ uf.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=
+ 70000000014ACVDDAK&page=seatingplan&language=de&FilmID=91320000012ACVDDAK&
+ performance=7CC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/
+ 125190/Shaun%20das%20Schaf%20-%20Spuk%20im%20K%C3%BCrbisfeld
+URL:https://www.kinoevent.ch/detail/125190/Shaun%20das%20Schaf%20-%20Spuk%2
+ 0im%20K%C3%BCrbisfeld
+END:VEVENT
+BEGIN:VEVENT
+UID:8f7d13991003c591b69f8542ae899b5800ff0583@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261205T123000Z
+DTEND:20261205T143000Z
+SUMMARY:Dä Rägebogefisch
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Dialekt gesprochen\n\n
+ Als liebevolle Adaption durch die Augsburger Puppenkiste\, produziert vom 
+ Team von Heidi\, Di chli Häx und De Räuber Hotzenplotz und mit den Stimm
+ en von Max Hubacher und Luna Wedler\, erstrahlt der weltweit bekannte Kind
+ erbuch-Klassiker des Berner Autors und Illustrators Marcus Pfister erstmal
+ s auf der grossen Leinwand. Einzigartig\, zeitgemäss interpretiert - und 
+ auf Schweizerdeutsch!\n\nTickets: https://iframe.ticketshop.kinoevent.ch/l
+ andingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=2
+ 2320000012ACVDDAK&performance=8CC70000023ACVDDAK\nFilminfo: https://www.ki
+ noevent.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
+URL:https://www.kinoevent.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
+END:VEVENT
+BEGIN:VEVENT
+UID:f15abec60d74646a4bc217226e44a8cc733c9e05@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261205T123000Z
+DTEND:20261205T142400Z
+SUMMARY:Der Kater mit Hut
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\n114 Min.
+ \nBill Hader\, Xochitl Gomez und Tiago Martinez in einem Film von Alessand
+ ro Carloni\, Erica Rivinoja\n\nDer Chaos-Agent des I.I.I.I. soll den Gesch
+ wistern Gabby und Sebastian helfen\, sich in ihrer neuen Stadt einzuleben.
+  Sein übereifriges Vorgehen bringt die Hilfe jedoch schnell aus dem Ruder
+ .\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=80
+ 000000014ACVDDAK&page=seatingplan&language=de&FilmID=83320000012ACVDDAK&pe
+ rformance=7DC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/11
+ 1890/Der%20Kater%20mit%20Hut
+URL:https://www.kinoevent.ch/detail/111890/Der%20Kater%20mit%20Hut
+END:VEVENT
+BEGIN:VEVENT
+UID:f3f84c057800b2e9e0d7b5b2ea914ad8bcd2c8c8@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261205T141500Z
+DTEND:20261205T155800Z
+SUMMARY:Wie Verhext
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 6 (Bedrohung\, belastende Szenen) · 103 Min.\nHailee Steinfeld\, Rashid
+ a Jones und Jodie Foster in einem Film von Fawn Veerasunthorn\, Jason Hand
+ \, Josie Trinidad\n\nDie 16-jährige Billie fühlt sich unverstanden. Als 
+ sie magische Kräfte entdeckt\, verlässt sie ihre Heimat und gelangt in e
+ ine Welt der Hexen und Zauberer. Ihre Mutter Alice folgt ihr und muss alte
+  Familiengeheimnisse…\n\nTickets: https://iframe.ticketshop.kinoevent.ch
+ /landingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID
+ =43320000012ACVDDAK&performance=9CC70000023ACVDDAK\nFilminfo: https://www.
+ kinoevent.ch/detail/125221/Wie%20Verhext
+URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:fa7b6cf588fe51ec4974f695cbd02f06958bb361@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261205T144500Z
+DTEND:20261205T161200Z
+SUMMARY:Asterix und das Königreich Nubien
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 0 ·
+  87 Min.\nChristian Clavier\, Francois-Xavier Demaison und Bernard Alane i
+ n einem Film von Alexandre Heboyan\n\nEin verhängnisvolles Missgeschick v
+ erwandelt die Dorfbewohner in Kinder und raubt ihnen ihre gewohnte Stärke
+ .\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=80
+ 000000014ACVDDAK&page=seatingplan&language=de&FilmID=93320000012ACVDDAK&pe
+ rformance=8DC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/12
+ 3877/Asterix%20und%20das%20K%C3%B6nigreich%20Nubien
+URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
+ reich%20Nubien
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2094b49fb2a8f7741573af307d210c6b600276@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261205T164500Z
+DTEND:20261205T183200Z
+SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
+ nd Amir
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 6 (belastende Szenen) · 107 Min.\nKatharina Thalbach\, Bardo Böhlefeld
+  und Ulrike Kriener in einem Film von Helena Hufnagel\n\nDer 31-jährige s
+ chwule Geflüchtete Amir aus dem Iran zieht mit der 101-jährigen Berliner
+ in Agnes zusammen\, die kein Seniorenheim will\, aber Alltagshilfe braucht
+ . Aus der ungewöhnlichen Wohngemeinschaft wird eine tiefe\n\nTickets: htt
+ ps://iframe.ticketshop.kinoevent.ch/landingpage?center=70000000014ACVDDAK&
+ page=seatingplan&language=de&FilmID=A2320000012ACVDDAK&performance=ACC7000
+ 0023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/128122/Lieblingsmen
+ schen%20-%20Die%20au%C3%9Fergew%C3%B6hnliche%20Freundschaft%20von%20Agnes%
+ 20und%20Amir
+URL:https://www.kinoevent.ch/detail/128122/Lieblingsmenschen%20-%20Die%20au
+ %C3%9Fergew%C3%B6hnliche%20Freundschaft%20von%20Agnes%20und%20Amir
+END:VEVENT
+BEGIN:VEVENT
+UID:9e83ffd6214ae117c3eb8fa09d80eebccf072793@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261205T164500Z
+DTEND:20261205T184000Z
+SUMMARY:Ebenezer - Eine Weihnachtsgeschichte
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 12 (
+ Bedrohung\, belastende Themen) · 115 Min.\nJohnny Depp\, Rupert Grint und
+  Daisy Ridley in einem Film von Ti West\n\nDer geizige Ebenezer Scrooge wi
+ rd in der Weihnachtsnacht von drei Geistern heimgesucht\, die ihm Vergange
+ nheit\, Gegenwart und Zukunft zeigen und ihn zwingen\, sein Leben zu über
+ denken.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?cen
+ ter=80000000014ACVDDAK&page=seatingplan&language=de&FilmID=B3320000012ACVD
+ DAK&performance=9DC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/det
+ ail/125209/Ebenezer%20-%20Eine%20Weihnachtsgeschichte
+URL:https://www.kinoevent.ch/detail/125209/Ebenezer%20-%20Eine%20Weihnachts
+ geschichte
+END:VEVENT
+BEGIN:VEVENT
+UID:19fffcea42068de40a1776f51cb65d301fd3cbf4@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261205T191500Z
+DTEND:20261205T215400Z
+SUMMARY:Die Tribute von Panem - Sunrise on the Reaping
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 12 (Gewalt\, Bedrohung) · 159 Min.\nJoseph Zada\, Whitney Peak und Mcke
+ nna Grace in einem Film von Francis Lawrence\n\n24 Jahre vor Katniss wird 
+ Haymitch Abernathy aus Distrikt 12 für die 50. Hungerspiele ausgewählt u
+ nd muss seine Familie und seine große Liebe zurücklassen. Im Kapitol erk
+ ennt er die Macht\, die hinter den Spielen steckt.\n\nTickets: https://ifr
+ ame.ticketshop.kinoevent.ch/landingpage?center=70000000014ACVDDAK&page=sea
+ tingplan&language=de&FilmID=F2320000012ACVDDAK&performance=BCC70000023ACVD
+ DAK\nFilminfo: https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%
+ 20Panem%20-%20Sunrise%20on%20the%20Reaping
+URL:https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%20Panem%20-%
+ 20Sunrise%20on%20the%20Reaping
+END:VEVENT
+BEGIN:VEVENT
+UID:91687ad0a071a90517919a745f21a781628e1e43@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261205T191500Z
+DTEND:20261205T212300Z
+SUMMARY:I Play Rocky
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nFSK 12 (Selbstschädigung\, Verletzung) · 12
+ 8 Min.\nAnthony Ippolito\, Matt Dillon und AnnaSophia Robb in einem Film v
+ on Peter Farrelly\n\nNew York\, 1970er: Der erfolglose Schauspieler Sylves
+ ter Stallone sucht verzweifelt nach beruflichen Chancen. Ein Boxkampf zwis
+ chen Muhammad Ali und Chuck Wepner inspiriert ihn zu einem Drehbuch über 
+ einen Außenseiter\,…\n\nTickets: https://iframe.ticketshop.kinoevent.ch
+ /landingpage?center=80000000014ACVDDAK&page=seatingplan&language=de&FilmID
+ =53320000012ACVDDAK&performance=ADC70000023ACVDDAK\nFilminfo: https://www.
+ kinoevent.ch/detail/979/I%20Play%20Rocky
+URL:https://www.kinoevent.ch/detail/979/I%20Play%20Rocky
+END:VEVENT
+BEGIN:VEVENT
+UID:570126ef753cb97eb34850475f2d2d3b047e654e@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261206T100000Z
+DTEND:20261206T115300Z
+SUMMARY:FROM INSIDE OUT – Die Architektur von Peter Zumthor
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Filmreihe: Sonntags-Matinées\nOrt: Kinobar Leuzinger\nSprache/
+ Version: Deutsch gesprochen\nFSK 10 (belastende Szenen) · 113 Min.\nPeter
+  Zumthor und Wim Wenders in einem Film von Wim Wenders\n\nWim Wenders begl
+ eitet Peter Zumthor: vom gemeinsamen Kurzfilm bis zu zwei großen Bauvorha
+ ben – Fondation Beyeler in Riehen und das Los Angeles County Museum of A
+ rt.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=
+ 70000000014ACVDDAK&page=seatingplan&language=de&FilmID=B2320000012ACVDDAK&
+ performance=CCC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/
+ 120457/FROM%20INSIDE%20OUT%20%E2%80%93%20Die%20Architektur%20von%20Peter%2
+ 0Zumthor
+URL:https://www.kinoevent.ch/detail/120457/FROM%20INSIDE%20OUT%20%E2%80%93%
+ 20Die%20Architektur%20von%20Peter%20Zumthor
+END:VEVENT
+BEGIN:VEVENT
+UID:7cbe9c4336e85947a663424abe9f18a42ad69c74@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261206T123000Z
+DTEND:20261206T143000Z
+SUMMARY:Dä Rägebogefisch
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Dialekt gesprochen\n\n
+ Als liebevolle Adaption durch die Augsburger Puppenkiste\, produziert vom 
+ Team von Heidi\, Di chli Häx und De Räuber Hotzenplotz und mit den Stimm
+ en von Max Hubacher und Luna Wedler\, erstrahlt der weltweit bekannte Kind
+ erbuch-Klassiker des Berner Autors und Illustrators Marcus Pfister erstmal
+ s auf der grossen Leinwand. Einzigartig\, zeitgemäss interpretiert - und 
+ auf Schweizerdeutsch!\n\nTickets: https://iframe.ticketshop.kinoevent.ch/l
+ andingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=2
+ 2320000012ACVDDAK&performance=DCC70000023ACVDDAK\nFilminfo: https://www.ki
+ noevent.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
+URL:https://www.kinoevent.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
+END:VEVENT
+BEGIN:VEVENT
+UID:4142b8a3e166812e57f2310b695f0ef38a65840d@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261206T123000Z
+DTEND:20261206T142400Z
+SUMMARY:Der Kater mit Hut
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\n114 Min.
+ \nBill Hader\, Xochitl Gomez und Tiago Martinez in einem Film von Alessand
+ ro Carloni\, Erica Rivinoja\n\nDer Chaos-Agent des I.I.I.I. soll den Gesch
+ wistern Gabby und Sebastian helfen\, sich in ihrer neuen Stadt einzuleben.
+  Sein übereifriges Vorgehen bringt die Hilfe jedoch schnell aus dem Ruder
+ .\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=80
+ 000000014ACVDDAK&page=seatingplan&language=de&FilmID=83320000012ACVDDAK&pe
+ rformance=BDC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/11
+ 1890/Der%20Kater%20mit%20Hut
+URL:https://www.kinoevent.ch/detail/111890/Der%20Kater%20mit%20Hut
+END:VEVENT
+BEGIN:VEVENT
+UID:38d064dd705f31e1af3d56a28825475dd035da0c@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261206T141500Z
+DTEND:20261206T155800Z
+SUMMARY:Wie Verhext
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 6 (Bedrohung\, belastende Szenen) · 103 Min.\nHailee Steinfeld\, Rashid
+ a Jones und Jodie Foster in einem Film von Fawn Veerasunthorn\, Jason Hand
+ \, Josie Trinidad\n\nDie 16-jährige Billie fühlt sich unverstanden. Als 
+ sie magische Kräfte entdeckt\, verlässt sie ihre Heimat und gelangt in e
+ ine Welt der Hexen und Zauberer. Ihre Mutter Alice folgt ihr und muss alte
+  Familiengeheimnisse…\n\nTickets: https://iframe.ticketshop.kinoevent.ch
+ /landingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID
+ =43320000012ACVDDAK&performance=ECC70000023ACVDDAK\nFilminfo: https://www.
+ kinoevent.ch/detail/125221/Wie%20Verhext
+URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:c62188785c99c87a049e7dc4497dbcfb780b88dd@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261206T144500Z
+DTEND:20261206T161200Z
+SUMMARY:Asterix und das Königreich Nubien
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 0 ·
+  87 Min.\nChristian Clavier\, Francois-Xavier Demaison und Bernard Alane i
+ n einem Film von Alexandre Heboyan\n\nEin verhängnisvolles Missgeschick v
+ erwandelt die Dorfbewohner in Kinder und raubt ihnen ihre gewohnte Stärke
+ .\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=80
+ 000000014ACVDDAK&page=seatingplan&language=de&FilmID=93320000012ACVDDAK&pe
+ rformance=CDC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/12
+ 3877/Asterix%20und%20das%20K%C3%B6nigreich%20Nubien
+URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
+ reich%20Nubien
+END:VEVENT
+BEGIN:VEVENT
 UID:f425ca2694fdea62b4c4bad342bd1b243efbcf55@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261206T163000Z
 DTEND:20261206T191500Z
 SUMMARY:Andre Rieu´s 2026 Christmas Concert: Let it Snow!
@@ -316,8 +680,105 @@ URL:https://www.kinoevent.ch/detail/128372/Andre%20Rieu%C2%B4s%202026%20Chr
  istmas%20Concert%3A%20Let%20it%20Snow%21
 END:VEVENT
 BEGIN:VEVENT
+UID:cc5c166adc7d2bab5bb9ff83a2875fec251650a5@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261206T170000Z
+DTEND:20261206T183500Z
+SUMMARY:Frank & Louis
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Filmreihe: Schlosskino Sélection\nOrt: Schlosskino\nSprache/Ve
+ rsion: So 22. 11.: Deutsch gesprochen.\nFSK 12 (Gewalt\, belastende Themen
+ ) · 95 Min.\nKingsley Ben-Adir\, Rob Morgan und Rene Perez in einem Film 
+ von Petra Biondina Volpe\n\nFrank sitzt lebenslänglich im Gefängnis. Als
+  Pfleger für demenzkranke Insassen trifft er auf Louis und entwickelt ein
+ e tiefe Freundschaft\, die ihm zeigt\, wie er ein besserer Mensch werden k
+ ann.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center
+ =80000000014ACVDDAK&page=seatingplan&language=de&FilmID=92320000012ACVDDAK
+ &performance=DDC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail
+ /131399/Frank%20%26%20Louis
+URL:https://www.kinoevent.ch/detail/131399/Frank%20%26%20Louis
+END:VEVENT
+BEGIN:VEVENT
+UID:072945681bc55425f24bc1dbd8d287dd9c3c3350@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261206T191500Z
+DTEND:20261206T215400Z
+SUMMARY:Die Tribute von Panem - Sunrise on the Reaping
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 12 (Gewalt\, Bedrohung) · 159 Min.\nJoseph Zada\, Whitney Peak und Mcke
+ nna Grace in einem Film von Francis Lawrence\n\n24 Jahre vor Katniss wird 
+ Haymitch Abernathy aus Distrikt 12 für die 50. Hungerspiele ausgewählt u
+ nd muss seine Familie und seine große Liebe zurücklassen. Im Kapitol erk
+ ennt er die Macht\, die hinter den Spielen steckt.\n\nTickets: https://ifr
+ ame.ticketshop.kinoevent.ch/landingpage?center=70000000014ACVDDAK&page=sea
+ tingplan&language=de&FilmID=F2320000012ACVDDAK&performance=FCC70000023ACVD
+ DAK\nFilminfo: https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%
+ 20Panem%20-%20Sunrise%20on%20the%20Reaping
+URL:https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%20Panem%20-%
+ 20Sunrise%20on%20the%20Reaping
+END:VEVENT
+BEGIN:VEVENT
+UID:a3d854d930644a5de80797d87cc3eca4546f7784@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261206T191500Z
+DTEND:20261206T211000Z
+SUMMARY:Ebenezer - Eine Weihnachtsgeschichte
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 12 (
+ Bedrohung\, belastende Themen) · 115 Min.\nJohnny Depp\, Rupert Grint und
+  Daisy Ridley in einem Film von Ti West\n\nDer geizige Ebenezer Scrooge wi
+ rd in der Weihnachtsnacht von drei Geistern heimgesucht\, die ihm Vergange
+ nheit\, Gegenwart und Zukunft zeigen und ihn zwingen\, sein Leben zu über
+ denken.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?cen
+ ter=80000000014ACVDDAK&page=seatingplan&language=de&FilmID=B3320000012ACVD
+ DAK&performance=EDC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/det
+ ail/125209/Ebenezer%20-%20Eine%20Weihnachtsgeschichte
+URL:https://www.kinoevent.ch/detail/125209/Ebenezer%20-%20Eine%20Weihnachts
+ geschichte
+END:VEVENT
+BEGIN:VEVENT
+UID:62f201a560eb639cd75fdff4f1f30fa37044e1d3@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261207T183000Z
+DTEND:20261207T212400Z
+SUMMARY:You Can See Everything
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Filmreihe: Schlosskino Sélection\nOrt: Schlosskino\nFSK 12 (se
+ xualisierte Gewalt\, belastende Themen) · 174 Min.\nElizabeth Holmes\, Na
+ than Fielder und Billy Evans in einem Film von Nathan Fielder\, Lance Oppe
+ nheim\n\n34 Tage vor ihrer Inhaftierung lässt Elizabeth Holmes\, Gründer
+ in des gescheiterten Biotech-Unternehmens Theranos und verurteilte Betrüg
+ erin\, einen skeptischen Blick auf ihr Leben und ihre Taten zu.\n\nTickets
+ : https://iframe.ticketshop.kinoevent.ch/landingpage?center=80000000014ACV
+ DDAK&page=seatingplan&language=de&FilmID=A3320000012ACVDDAK&performance=FD
+ C70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/132445/You%20C
+ an%20See%20Everything
+URL:https://www.kinoevent.ch/detail/132445/You%20Can%20See%20Everything
+END:VEVENT
+BEGIN:VEVENT
+UID:03eba289fc1b8fe2834a4c6d3df735401468748c@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261207T190000Z
+DTEND:20261207T213900Z
+SUMMARY:Die Tribute von Panem - Sunrise on the Reaping
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 12 (Gewalt\, Bedrohung) · 159 Min.\nJoseph Zada\, Whitney Peak und Mcke
+ nna Grace in einem Film von Francis Lawrence\n\n24 Jahre vor Katniss wird 
+ Haymitch Abernathy aus Distrikt 12 für die 50. Hungerspiele ausgewählt u
+ nd muss seine Familie und seine große Liebe zurücklassen. Im Kapitol erk
+ ennt er die Macht\, die hinter den Spielen steckt.\n\nTickets: https://ifr
+ ame.ticketshop.kinoevent.ch/landingpage?center=70000000014ACVDDAK&page=sea
+ tingplan&language=de&FilmID=F2320000012ACVDDAK&performance=0DC70000023ACVD
+ DAK\nFilminfo: https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%
+ 20Panem%20-%20Sunrise%20on%20the%20Reaping
+URL:https://www.kinoevent.ch/detail/125215/Die%20Tribute%20von%20Panem%20-%
+ 20Sunrise%20on%20the%20Reaping
+END:VEVENT
+BEGIN:VEVENT
 UID:8a87b4457fdb24436ead437cc002ec14bfb0981e@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261208T133000Z
 DTEND:20261208T170500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Carmen
@@ -336,8 +797,161 @@ URL:https://www.kinoevent.ch/detail/32722/RBO%20Live%202026-27%3A%20The%20R
  oyal%20Opera%20Carmen
 END:VEVENT
 BEGIN:VEVENT
+UID:b205ea654e1336b86b1a380a3ee813ce6d67fe4e@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261208T183000Z
+DTEND:20261208T212400Z
+SUMMARY:You Can See Everything
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Filmreihe: Schlosskino Sélection\nOrt: Schlosskino\nFSK 12 (se
+ xualisierte Gewalt\, belastende Themen) · 174 Min.\nElizabeth Holmes\, Na
+ than Fielder und Billy Evans in einem Film von Nathan Fielder\, Lance Oppe
+ nheim\n\n34 Tage vor ihrer Inhaftierung lässt Elizabeth Holmes\, Gründer
+ in des gescheiterten Biotech-Unternehmens Theranos und verurteilte Betrüg
+ erin\, einen skeptischen Blick auf ihr Leben und ihre Taten zu.\n\nTickets
+ : https://iframe.ticketshop.kinoevent.ch/landingpage?center=80000000014ACV
+ DDAK&page=seatingplan&language=de&FilmID=A3320000012ACVDDAK&performance=0E
+ C70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/132445/You%20C
+ an%20See%20Everything
+URL:https://www.kinoevent.ch/detail/132445/You%20Can%20See%20Everything
+END:VEVENT
+BEGIN:VEVENT
+UID:0dc009c4d4bf1f4448ce22ce25b723cc086cdf07@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261208T190000Z
+DTEND:20261208T213900Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Englisch gesprochen - 
+ deutsche und franz. Untertitel\nFSK 12 (Gewalt\, Bedrohung) · 159 Min.\nJ
+ oseph Zada\, Whitney Peak und Mckenna Grace in einem Film von Francis Lawr
+ ence\n\nTwenty-four years before Katniss Everdeen enters the arena\, Haymi
+ tch Abernathy becomes the center of an event that will shape his life prof
+ oundly.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?cen
+ ter=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=F2320000012ACVD
+ DAK&performance=1DC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/det
+ ail/125216/The%20Hunger%20Games%3A%20Sunrise%20on%20the%20Reaping
+URL:https://www.kinoevent.ch/detail/125216/The%20Hunger%20Games%3A%20Sunris
+ e%20on%20the%20Reaping
+END:VEVENT
+BEGIN:VEVENT
+UID:9002d2a7d91dc188b19c56243e21df1856c2e6bf@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261209T123000Z
+DTEND:20261209T143000Z
+SUMMARY:Dä Rägebogefisch
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Dialekt gesprochen\n\n
+ Als liebevolle Adaption durch die Augsburger Puppenkiste\, produziert vom 
+ Team von Heidi\, Di chli Häx und De Räuber Hotzenplotz und mit den Stimm
+ en von Max Hubacher und Luna Wedler\, erstrahlt der weltweit bekannte Kind
+ erbuch-Klassiker des Berner Autors und Illustrators Marcus Pfister erstmal
+ s auf der grossen Leinwand. Einzigartig\, zeitgemäss interpretiert - und 
+ auf Schweizerdeutsch!\n\nTickets: https://iframe.ticketshop.kinoevent.ch/l
+ andingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=2
+ 2320000012ACVDDAK&performance=2DC70000023ACVDDAK\nFilminfo: https://www.ki
+ noevent.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
+URL:https://www.kinoevent.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
+END:VEVENT
+BEGIN:VEVENT
+UID:b433504b0d955654660579622ebfcf77a6d006ce@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261209T123000Z
+DTEND:20261209T142400Z
+SUMMARY:Der Kater mit Hut
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\n114 Min.
+ \nBill Hader\, Xochitl Gomez und Tiago Martinez in einem Film von Alessand
+ ro Carloni\, Erica Rivinoja\n\nDer Chaos-Agent des I.I.I.I. soll den Gesch
+ wistern Gabby und Sebastian helfen\, sich in ihrer neuen Stadt einzuleben.
+  Sein übereifriges Vorgehen bringt die Hilfe jedoch schnell aus dem Ruder
+ .\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=80
+ 000000014ACVDDAK&page=seatingplan&language=de&FilmID=83320000012ACVDDAK&pe
+ rformance=3EC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/11
+ 1890/Der%20Kater%20mit%20Hut
+URL:https://www.kinoevent.ch/detail/111890/Der%20Kater%20mit%20Hut
+END:VEVENT
+BEGIN:VEVENT
+UID:ee45d2017fab437996a2b34ff2a04c4bd5e0cdad@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261209T141500Z
+DTEND:20261209T155800Z
+SUMMARY:Wie Verhext
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 6 (Bedrohung\, belastende Szenen) · 103 Min.\nHailee Steinfeld\, Rashid
+ a Jones und Jodie Foster in einem Film von Fawn Veerasunthorn\, Jason Hand
+ \, Josie Trinidad\n\nDie 16-jährige Billie fühlt sich unverstanden. Als 
+ sie magische Kräfte entdeckt\, verlässt sie ihre Heimat und gelangt in e
+ ine Welt der Hexen und Zauberer. Ihre Mutter Alice folgt ihr und muss alte
+  Familiengeheimnisse…\n\nTickets: https://iframe.ticketshop.kinoevent.ch
+ /landingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID
+ =43320000012ACVDDAK&performance=3DC70000023ACVDDAK\nFilminfo: https://www.
+ kinoevent.ch/detail/125221/Wie%20Verhext
+URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
+END:VEVENT
+BEGIN:VEVENT
+UID:46b962a47248bc2b0fa369b00f39869e7032c0d9@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261209T144500Z
+DTEND:20261209T161200Z
+SUMMARY:Asterix und das Königreich Nubien
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 0 ·
+  87 Min.\nChristian Clavier\, Francois-Xavier Demaison und Bernard Alane i
+ n einem Film von Alexandre Heboyan\n\nEin verhängnisvolles Missgeschick v
+ erwandelt die Dorfbewohner in Kinder und raubt ihnen ihre gewohnte Stärke
+ .\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=80
+ 000000014ACVDDAK&page=seatingplan&language=de&FilmID=93320000012ACVDDAK&pe
+ rformance=2EC70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/12
+ 3877/Asterix%20und%20das%20K%C3%B6nigreich%20Nubien
+URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
+ reich%20Nubien
+END:VEVENT
+BEGIN:VEVENT
+UID:ee2d77cea0a38cd9f65f09abb0ec261cbb0f4117@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261209T164500Z
+DTEND:20261209T183200Z
+SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
+ nd Amir
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
+ K 6 (belastende Szenen) · 107 Min.\nKatharina Thalbach\, Bardo Böhlefeld
+  und Ulrike Kriener in einem Film von Helena Hufnagel\n\nDer 31-jährige s
+ chwule Geflüchtete Amir aus dem Iran zieht mit der 101-jährigen Berliner
+ in Agnes zusammen\, die kein Seniorenheim will\, aber Alltagshilfe braucht
+ . Aus der ungewöhnlichen Wohngemeinschaft wird eine tiefe\n\nTickets: htt
+ ps://iframe.ticketshop.kinoevent.ch/landingpage?center=70000000014ACVDDAK&
+ page=seatingplan&language=de&FilmID=A2320000012ACVDDAK&performance=4DC7000
+ 0023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/128122/Lieblingsmen
+ schen%20-%20Die%20au%C3%9Fergew%C3%B6hnliche%20Freundschaft%20von%20Agnes%
+ 20und%20Amir
+URL:https://www.kinoevent.ch/detail/128122/Lieblingsmenschen%20-%20Die%20au
+ %C3%9Fergew%C3%B6hnliche%20Freundschaft%20von%20Agnes%20und%20Amir
+END:VEVENT
+BEGIN:VEVENT
+UID:29a1e72efde2ff6e78fbb68373efaead7447bda8@kino-ics
+DTSTAMP:20261130T110001Z
+DTSTART:20261209T170000Z
+DTEND:20261209T195400Z
+SUMMARY:You Can See Everything
+LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
+DESCRIPTION:Filmreihe: Schlosskino Sélection\nOrt: Schlosskino\nFSK 12 (se
+ xualisierte Gewalt\, belastende Themen) · 174 Min.\nElizabeth Holmes\, Na
+ than Fielder und Billy Evans in einem Film von Nathan Fielder\, Lance Oppe
+ nheim\n\n34 Tage vor ihrer Inhaftierung lässt Elizabeth Holmes\, Gründer
+ in des gescheiterten Biotech-Unternehmens Theranos und verurteilte Betrüg
+ erin\, einen skeptischen Blick auf ihr Leben und ihre Taten zu.\n\nTickets
+ : https://iframe.ticketshop.kinoevent.ch/landingpage?center=80000000014ACV
+ DDAK&page=seatingplan&language=de&FilmID=A3320000012ACVDDAK&performance=4E
+ C70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/132445/You%20C
+ an%20See%20Everything
+URL:https://www.kinoevent.ch/detail/132445/You%20Can%20See%20Everything
+END:VEVENT
+BEGIN:VEVENT
 UID:3512cb6588920749d62b167c2e93889ba509d84e@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261209T191500Z
 DTEND:20261209T203800Z
 SUMMARY:Ghost in the Shell [The Ones we Love]
@@ -363,7 +977,7 @@ CATEGORIES:The Ones we Love
 END:VEVENT
 BEGIN:VEVENT
 UID:ab923ebfb56b18643a9af8b04676d31ecd5f4786@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261215T133000Z
 DTEND:20261215T162000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Der Nussknacker
@@ -382,7 +996,7 @@ URL:https://www.kinoevent.ch/detail/93864/RBO%20Live%202026-27%3A%20The%20R
 END:VEVENT
 BEGIN:VEVENT
 UID:703effe931c8a8ca3f6275e3524372359b00d675@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261215T230100Z
 DTEND:20261216T013200Z
 SUMMARY:Avengers: Doomsday
@@ -400,7 +1014,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:2eee1d4e4b1939c84ad38949d088d6156ad1f060@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261216T153000Z
 DTEND:20261216T180100Z
 SUMMARY:Avengers: Doomsday
@@ -418,7 +1032,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:07e36b4dd55ccc991429c6c3b548e3a878ef3572@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20261216T184500Z
 DTEND:20261216T211600Z
 SUMMARY:Avengers: Doomsday
@@ -436,7 +1050,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:ccf340ab02177f7d33f0b27402bc3dc7b2216b05@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270116T160000Z
 DTEND:20270116T173000Z
 SUMMARY:König Armon - Zwischen den Kämpfen
@@ -455,7 +1069,7 @@ URL:https://www.kinoevent.ch/detail/131451/K%C3%B6nig%20Armon%20-%20Zwische
 END:VEVENT
 BEGIN:VEVENT
 UID:b237a5a955fc1bee115e3aa1132456d18fd1aabd@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270116T191500Z
 DTEND:20270116T204500Z
 SUMMARY:König Armon - Zwischen den Kämpfen
@@ -474,7 +1088,7 @@ URL:https://www.kinoevent.ch/detail/131451/K%C3%B6nig%20Armon%20-%20Zwische
 END:VEVENT
 BEGIN:VEVENT
 UID:92036061bad540f4a7ed1143e6f379f8d376fe8e@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270127T184500Z
 DTEND:20270127T203700Z
 SUMMARY:Komplizinnen - Vernunft ist keine Lösung
@@ -494,7 +1108,7 @@ URL:https://www.kinoevent.ch/detail/125238/Komplizinnen%20-%20Vernunft%20is
 END:VEVENT
 BEGIN:VEVENT
 UID:bedd10db798779f0291ec9a898585934c7d9ef3f@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270203T164500Z
 DTEND:20270203T223500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Götterdämmerung
@@ -514,7 +1128,7 @@ URL:https://www.kinoevent.ch/detail/128867/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:24e9b0ec251e1e95864d1059b7f2066ffd5e4f16@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270223T184500Z
 DTEND:20270223T221500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Cosi fan tutte
@@ -534,7 +1148,7 @@ URL:https://www.kinoevent.ch/detail/128868/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:0ec56853aec713f9597a1cf85350e13e1d1a4b8c@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270323T183000Z
 DTEND:20270323T203000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Alice im Wunderland
@@ -554,7 +1168,7 @@ URL:https://www.kinoevent.ch/detail/129048/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:ec593d140c6fb8d23a2a106778dc9c6611662109@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270330T123000Z
 DTEND:20270330T160000Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Cosi fan tutte
@@ -574,7 +1188,7 @@ URL:https://www.kinoevent.ch/detail/128868/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:cf5a5beba03b8d3a57ca0c36da3c50685057ae7b@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270413T123000Z
 DTEND:20270413T143000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Alice im Wunderland
@@ -594,7 +1208,7 @@ URL:https://www.kinoevent.ch/detail/129048/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:766c83766210f5dfd4d579f2f5a90f2d3f7d806f@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270422T181500Z
 DTEND:20270422T201500Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Schwanensee
@@ -614,7 +1228,7 @@ URL:https://www.kinoevent.ch/detail/129049/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:cca34b14f0063784519b4acb2041b8eba0a5c104@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270505T180000Z
 DTEND:20270505T211500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Tosca
@@ -635,7 +1249,7 @@ URL:https://www.kinoevent.ch/detail/93865/RBO%20Live%202026-27%3A%20The%20R
 END:VEVENT
 BEGIN:VEVENT
 UID:8cdd94178792d1de73a51ece14bd7153effb7789@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270518T123000Z
 DTEND:20270518T143000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Schwanensee
@@ -655,7 +1269,7 @@ URL:https://www.kinoevent.ch/detail/129049/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:e5b1dd5287d995d45e06572fbcbf417ab5663029@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270525T173000Z
 DTEND:20270525T200000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Romeo und Julia
@@ -675,7 +1289,7 @@ URL:https://www.kinoevent.ch/detail/126150/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:82891884f82a190f5060354b38a192937ff0ad4a@kino-ics
-DTSTAMP:20261130T070001Z
+DTSTAMP:20261130T110001Z
 DTSTART:20270608T123000Z
 DTEND:20270608T154500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Tosca
