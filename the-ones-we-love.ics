@@ -8,30 +8,4 @@ X-WR-CALDESC:Nur die Filmreihe The Ones we Love (Kinoevent Rapperswil)
 X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-UID:3512cb6588920749d62b167c2e93889ba509d84e@kino-ics
-DTSTAMP:20261112T050001Z
-DTSTART:20261209T191500Z
-DTEND:20261209T203800Z
-SUMMARY:Ghost in the Shell [The Ones we Love]
-LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
-DESCRIPTION:⭐ Besonderheit: Teil der Filmreihe «The Ones we Love»\nOrt:
-  Kinobar Leuzinger\nSprache/Version: Originalversion japanisch/deutsche Un
- tertitel\nFSK 16 · 83 Min.\n\nIhr habt es so gewollt ! Aus der THE ONES W
- E LOVE CLASSIC-Filmreihe zeigen wir GHOST IN THE SHELL von Mamoru Oshii au
- s dem Jahr 1995. Der Film ist eine Adaption des Manga-Comics von Masamune 
- Shirow. Unter der Regie von Mamoru Oshii kam er 1995 in die Kinos und zäh
- lt zu den Klassikern dieses Genres. Im Jahr 2029 sind die Barrieren unsere
- r Welt durch das Netz und die Kybernetik niedergerissen worden\, aber das 
- bringt den Menschen eine neue Verwundbarkeit in Form von Brain-Hacking. Al
- s ein gesuchter Hacker\, der als Puppenspieler bekannt ist\, anfängt\, si
- e in die Politik zu verwickeln\, wird die Sektion 9\, eine Gruppe kybernet
- isch verbesserter Polizisten\, gerufen\, um zu ermitteln und den Puppenspi
- eler zu stoppen.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landin
- gpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=823200
- 00012ACVDDAK&performance=3EB70000023ACVDDAK\nFilminfo: https://www.kinoeve
- nt.ch/detail/132345/Ghost%20in%20the%20Shell
-URL:https://www.kinoevent.ch/detail/132345/Ghost%20in%20the%20Shell
-CATEGORIES:The Ones we Love
-END:VEVENT
 END:VCALENDAR
