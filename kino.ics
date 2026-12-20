@@ -10,161 +10,8 @@ X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:b6b38c9c3c78c8241aa670e42457ea1734045ecd@kino-ics
-DTSTAMP:20261219T050001Z
-DTSTART:20261219T100000Z
-DTEND:20261219T111900Z
-SUMMARY:Shaun das Schaf - Spuk im Kürbisfeld
-LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
- K 0 · 79 Min.\nJustin Fletcher\, John Sparkes und Nina Sosanya in einem F
- ilm von Steve Cox\, Matthew Walker\n\nShauns Halloween-Pläne geraten durc
- heinander\, als der Farmer das Kürbisbeet zerstört. Seine Rettungsversuc
- he lösen Chaos aus: Der Farmer verschwindet\, ein haariges Wesen taucht a
- uf.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=
- 70000000014ACVDDAK&page=seatingplan&language=de&FilmID=91320000012ACVDDAK&
- performance=90D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/
- 125190/Shaun%20das%20Schaf%20-%20Spuk%20im%20K%C3%BCrbisfeld
-URL:https://www.kinoevent.ch/detail/125190/Shaun%20das%20Schaf%20-%20Spuk%2
- 0im%20K%C3%BCrbisfeld
-END:VEVENT
-BEGIN:VEVENT
-UID:f26cb2ab9f576d9869b95a40831c082dcfc25cb5@kino-ics
-DTSTAMP:20261219T050001Z
-DTSTART:20261219T123000Z
-DTEND:20261219T143000Z
-SUMMARY:Dä Rägebogefisch
-LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Schlosskino\nSprache/Version: Dialekt gesprochen\n\nAls li
- ebevolle Adaption durch die Augsburger Puppenkiste\, produziert vom Team v
- on Heidi\, Di chli Häx und De Räuber Hotzenplotz und mit den Stimmen von
-  Max Hubacher und Luna Wedler\, erstrahlt der weltweit bekannte Kinderbuch
- -Klassiker des Berner Autors und Illustrators Marcus Pfister erstmals auf 
- der grossen Leinwand. Einzigartig\, zeitgemäss interpretiert - und auf Sc
- hweizerdeutsch!\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landing
- page?center=80000000014ACVDDAK&page=seatingplan&language=de&FilmID=2232000
- 0012ACVDDAK&performance=02D70000023ACVDDAK\nFilminfo: https://www.kinoeven
- t.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
-URL:https://www.kinoevent.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
-END:VEVENT
-BEGIN:VEVENT
-UID:455eda7654b62356e2f1be376d77a250a6d63115@kino-ics
-DTSTAMP:20261219T050001Z
-DTSTART:20261219T130000Z
-DTEND:20261219T144300Z
-SUMMARY:Wie Verhext
-LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
- K 6 (Bedrohung\, belastende Szenen) · 103 Min.\nHailee Steinfeld\, Rashid
- a Jones und Jodie Foster in einem Film von Fawn Veerasunthorn\, Jason Hand
- \, Josie Trinidad\n\nDie 16-jährige Billie fühlt sich unverstanden. Als 
- sie magische Kräfte entdeckt\, verlässt sie ihre Heimat und gelangt in e
- ine Welt der Hexen und Zauberer. Ihre Mutter Alice folgt ihr und muss alte
-  Familiengeheimnisse…\n\nTickets: https://iframe.ticketshop.kinoevent.ch
- /landingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID
- =43320000012ACVDDAK&performance=A0D70000023ACVDDAK\nFilminfo: https://www.
- kinoevent.ch/detail/125221/Wie%20Verhext
-URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
-END:VEVENT
-BEGIN:VEVENT
-UID:0a63c74ae4a56918604ec74fb56063c86038f4aa@kino-ics
-DTSTAMP:20261219T050001Z
-DTSTART:20261219T143000Z
-DTEND:20261219T155700Z
-SUMMARY:Asterix und das Königreich Nubien
-LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 6 ·
-  87 Min.\nChristian Clavier\, Francois-Xavier Demaison und Eye Haidara in 
- einem Film von Alexandre Heboyan\n\nEin Missgeschick verwandelt die Dorfbe
- wohner in Kinder und raubt ihnen ihre Kraft. Druide Miraculix braucht eine
-  Zutat aus dem fernen Nubien\, weshalb Asterix und Obelix zu…\n\nTickets
- : https://iframe.ticketshop.kinoevent.ch/landingpage?center=80000000014ACV
- DDAK&page=seatingplan&language=de&FilmID=93320000012ACVDDAK&performance=12
- D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/123877/Asterix
- %20und%20das%20K%C3%B6nigreich%20Nubien
-URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
- reich%20Nubien
-END:VEVENT
-BEGIN:VEVENT
-UID:5261174429f41502141a953a5b2ff654a5be0ac1@kino-ics
-DTSTAMP:20261219T050001Z
-DTSTART:20261219T153000Z
-DTEND:20261219T180000Z
-SUMMARY:Avengers: Doomsday
-LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
- K 12 (Gewalt\, Bedrohung) · 150 Min.\nRobert Downey Jr.\, Chris Evans und
-  Chris Hemsworth in einem Film von Joe Russo\, Anthony Russo\n\nDoctor Doo
- m (Robert Downey Jr.) nutzt eine kosmische Krise im Multiversum für seine
-  finsteren Pläne. Um ihn zu stoppen\, verbünden sich Helden aus drei Uni
- versen\, müssen zuvor jedoch ihre eigenen Differenzen überwinden.\n\nTic
- kets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=7000000001
- 4ACVDDAK&page=seatingplan&language=de&FilmID=72320000012ACVDDAK&performanc
- e=C0D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/102551/Ave
- ngers%3A%20Doomsday
-URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
-END:VEVENT
-BEGIN:VEVENT
-UID:e1087919931d053aabb1378f1d7676e4eb9812b5@kino-ics
-DTSTAMP:20261219T050001Z
-DTSTART:20261219T163000Z
-DTEND:20261219T182500Z
-SUMMARY:Ebenezer - Eine Weihnachtsgeschichte
-LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 12 (
- Bedrohung\, belastende Themen) · 115 Min.\nJohnny Depp\, Rupert Grint und
-  Daisy Ridley in einem Film von Ti West\n\nDer geizige Ebenezer Scrooge wi
- rd in der Weihnachtsnacht von drei Geistern heimgesucht\, die ihm Vergange
- nheit\, Gegenwart und Zukunft zeigen und ihn zwingen\, sein Leben zu über
- denken.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpage?cen
- ter=80000000014ACVDDAK&page=seatingplan&language=de&FilmID=B3320000012ACVD
- DAK&performance=32D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/det
- ail/125209/Ebenezer%20-%20Eine%20Weihnachtsgeschichte
-URL:https://www.kinoevent.ch/detail/125209/Ebenezer%20-%20Eine%20Weihnachts
- geschichte
-END:VEVENT
-BEGIN:VEVENT
-UID:02e536f5dc993bf9e09d4115681866077d715fc9@kino-ics
-DTSTAMP:20261219T050001Z
-DTSTART:20261219T190000Z
-DTEND:20261219T213000Z
-SUMMARY:Avengers: Doomsday
-LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
- K 12 (Gewalt\, Bedrohung) · 150 Min.\nRobert Downey Jr.\, Chris Evans und
-  Chris Hemsworth in einem Film von Joe Russo\, Anthony Russo\n\nDoctor Doo
- m (Robert Downey Jr.) nutzt eine kosmische Krise im Multiversum für seine
-  finsteren Pläne. Um ihn zu stoppen\, verbünden sich Helden aus drei Uni
- versen\, müssen zuvor jedoch ihre eigenen Differenzen überwinden.\n\nTic
- kets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=7000000001
- 4ACVDDAK&page=seatingplan&language=de&FilmID=72320000012ACVDDAK&performanc
- e=D0D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/102551/Ave
- ngers%3A%20Doomsday
-URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
-END:VEVENT
-BEGIN:VEVENT
-UID:32edbafb8d8c8d917bf08afea8eddc5eee25bbcb@kino-ics
-DTSTAMP:20261219T050001Z
-DTSTART:20261219T190000Z
-DTEND:20261219T213000Z
-SUMMARY:Dune: Part Three
-LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 12 (
- Gewalt) · 150 Min.\nTimothee Chalamet\, Zendaya und Jason Momoa in einem 
- Film von Denis Villeneuve\n\nZwei Jahrzehnte nach seinem Machtantritt herr
- scht Paul Atreides als skrupelloser Imperator. Doch alte Verbündete kehre
- n zurück\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schat
- ten. Zwischen Visionen des Untergangs und der Rückkehr seiner verlorenen 
- Liebe muss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://i
- frame.ticketshop.kinoevent.ch/landingpage?center=80000000014ACVDDAK&page=s
- eatingplan&language=de&FilmID=C3320000012ACVDDAK&performance=42D70000023AC
- VDDAK\nFilminfo: https://www.kinoevent.ch/detail/125225/Dune%3A%20Part%20T
- hree
-URL:https://www.kinoevent.ch/detail/125225/Dune%3A%20Part%20Three
-END:VEVENT
-BEGIN:VEVENT
 UID:4fa1fc03e109bbb49704524aa90ea306e43ea6d2@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261220T100000Z
 DTEND:20261220T112400Z
 SUMMARY:Derborance - Die Zeit der Tiere
@@ -188,7 +35,7 @@ URL:https://www.kinoevent.ch/detail/133603/Derborance%20-%20Die%20Zeit%20de
 END:VEVENT
 BEGIN:VEVENT
 UID:58f1c578216090840b11b205fb601e61f044c197@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261220T123000Z
 DTEND:20261220T141700Z
 SUMMARY:Der Kater mit Hut
@@ -207,7 +54,7 @@ URL:https://www.kinoevent.ch/detail/111890/Der%20Kater%20mit%20Hut
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1746169cf778c6e2810833e4b7dfe5165999bf@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261220T130000Z
 DTEND:20261220T144300Z
 SUMMARY:Wie Verhext
@@ -226,7 +73,7 @@ URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
 END:VEVENT
 BEGIN:VEVENT
 UID:e8ead9717e2ccaf09d41b78068d6ad7aecb2c859@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261220T143000Z
 DTEND:20261220T155700Z
 SUMMARY:Asterix und das Königreich Nubien
@@ -245,7 +92,7 @@ URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
 END:VEVENT
 BEGIN:VEVENT
 UID:46618a6053dc0fa53a6f5cbe8bbdadc8c7a64c65@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261220T153000Z
 DTEND:20261220T180000Z
 SUMMARY:Avengers: Doomsday
@@ -264,7 +111,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:2ea0255a37abce69f6a31186fd1e16d107e08a4e@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261220T163000Z
 DTEND:20261220T181700Z
 SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
@@ -286,7 +133,7 @@ URL:https://www.kinoevent.ch/detail/128122/Lieblingsmenschen%20-%20Die%20au
 END:VEVENT
 BEGIN:VEVENT
 UID:a47ab5cb7341927d1548d1ce657183ea86bdad54@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261220T190000Z
 DTEND:20261220T213000Z
 SUMMARY:Avengers: Doomsday
@@ -305,7 +152,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:9114863f6cc242af8096f835cd36b78d105a5e1f@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261220T190000Z
 DTEND:20261220T213000Z
 SUMMARY:Dune: Part Three
@@ -325,7 +172,7 @@ URL:https://www.kinoevent.ch/detail/125225/Dune%3A%20Part%20Three
 END:VEVENT
 BEGIN:VEVENT
 UID:27ccdf3acd6bdb8a2cf9e921c4d95f55455133bc@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261221T123000Z
 DTEND:20261221T143000Z
 SUMMARY:Dä Rägebogefisch
@@ -344,7 +191,7 @@ URL:https://www.kinoevent.ch/detail/131450/D%C3%A4%20R%C3%A4gebogefisch
 END:VEVENT
 BEGIN:VEVENT
 UID:18c53bb4bc605964d0a723fb9594d484d2f22352@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261221T130000Z
 DTEND:20261221T144300Z
 SUMMARY:Wie Verhext
@@ -363,7 +210,7 @@ URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
 END:VEVENT
 BEGIN:VEVENT
 UID:2aad0a84e5ef94bb956097997b71bb7ec9a556d1@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261221T143000Z
 DTEND:20261221T155700Z
 SUMMARY:Asterix und das Königreich Nubien
@@ -382,7 +229,7 @@ URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
 END:VEVENT
 BEGIN:VEVENT
 UID:e45b3b5139324ebf111a398db24e1d7e712d1db5@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261221T153000Z
 DTEND:20261221T180000Z
 SUMMARY:Avengers: Doomsday
@@ -401,7 +248,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:ed767835e081c13f4e27db257cf74b195bdfcc55@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261221T163000Z
 DTEND:20261221T182500Z
 SUMMARY:Ebenezer - Eine Weihnachtsgeschichte
@@ -420,7 +267,7 @@ URL:https://www.kinoevent.ch/detail/125209/Ebenezer%20-%20Eine%20Weihnachts
 END:VEVENT
 BEGIN:VEVENT
 UID:37c73fc0be0c7b45f7930fa31ecc05937867d5d2@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261221T190000Z
 DTEND:20261221T213000Z
 SUMMARY:Avengers: Doomsday
@@ -439,7 +286,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:7f7e175143fce1439da65e0062f762c23c744f95@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261221T190000Z
 DTEND:20261221T213000Z
 SUMMARY:Dune: Part Three
@@ -459,7 +306,7 @@ URL:https://www.kinoevent.ch/detail/125225/Dune%3A%20Part%20Three
 END:VEVENT
 BEGIN:VEVENT
 UID:a40bac9b71939eea80bd57575272a8392bcb601b@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261222T123000Z
 DTEND:20261222T141700Z
 SUMMARY:Der Kater mit Hut
@@ -478,7 +325,7 @@ URL:https://www.kinoevent.ch/detail/111890/Der%20Kater%20mit%20Hut
 END:VEVENT
 BEGIN:VEVENT
 UID:ff9401da6317c56b898a6be543af0709bd9b2c75@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261222T130000Z
 DTEND:20261222T144300Z
 SUMMARY:Wie Verhext
@@ -497,7 +344,7 @@ URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
 END:VEVENT
 BEGIN:VEVENT
 UID:597bedfcd3ae8be7656f99440b87912de9d42f0e@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261222T143000Z
 DTEND:20261222T155700Z
 SUMMARY:Asterix und das Königreich Nubien
@@ -516,7 +363,7 @@ URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
 END:VEVENT
 BEGIN:VEVENT
 UID:cf6bb2696cf5604676292c09cdf54d2dd612ff64@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261222T153000Z
 DTEND:20261222T180000Z
 SUMMARY:Avengers: Doomsday
@@ -535,7 +382,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:c8d4aa557f24a1e35a62290f60cefb9006e943fa@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261222T163000Z
 DTEND:20261222T181700Z
 SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
@@ -557,7 +404,7 @@ URL:https://www.kinoevent.ch/detail/128122/Lieblingsmenschen%20-%20Die%20au
 END:VEVENT
 BEGIN:VEVENT
 UID:235ed05553a07f4253967ffc048799fd867f9186@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261222T190000Z
 DTEND:20261222T213000Z
 SUMMARY:Avengers: Doomsday
@@ -575,7 +422,7 @@ URL:https://www.kinoevent.ch/detail/117485/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:02740c42692abf3c8cc318d6c6a34dbfbc233878@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261222T190000Z
 DTEND:20261222T213000Z
 SUMMARY:Dune: Part Three
@@ -593,7 +440,7 @@ URL:https://www.kinoevent.ch/detail/125226/Dune%3A%20Part%20Three
 END:VEVENT
 BEGIN:VEVENT
 UID:e8d3005ed0eec2b95c9c9d58c15505f9d26f791a@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261223T123000Z
 DTEND:20261223T140800Z
 SUMMARY:Angry Birds 3 - Der Film
@@ -612,7 +459,7 @@ URL:https://www.kinoevent.ch/detail/125228/Angry%20Birds%203%20-%20Der%20Fi
 END:VEVENT
 BEGIN:VEVENT
 UID:34845a0d45f80e16b3d446eefe6e6b36b2418952@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261223T130000Z
 DTEND:20261223T144300Z
 SUMMARY:Wie Verhext
@@ -631,7 +478,7 @@ URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
 END:VEVENT
 BEGIN:VEVENT
 UID:93e1f0d5e24728c445799d58065de54aaa7e191d@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261223T143000Z
 DTEND:20261223T155700Z
 SUMMARY:Asterix und das Königreich Nubien
@@ -650,7 +497,7 @@ URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
 END:VEVENT
 BEGIN:VEVENT
 UID:ccb55ff6ab142cd97f6c8da31d2d30e6556f80ba@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261223T153000Z
 DTEND:20261223T180000Z
 SUMMARY:Avengers: Doomsday
@@ -669,7 +516,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:40e5b397ef6960c2159898b323cc2f27a22a7a13@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261223T163000Z
 DTEND:20261223T182500Z
 SUMMARY:Ebenezer - Eine Weihnachtsgeschichte
@@ -688,7 +535,7 @@ URL:https://www.kinoevent.ch/detail/125209/Ebenezer%20-%20Eine%20Weihnachts
 END:VEVENT
 BEGIN:VEVENT
 UID:ec7ad5517cf48d150b30f14a0d32ca1a509ae096@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261223T190000Z
 DTEND:20261223T213000Z
 SUMMARY:Avengers: Doomsday
@@ -707,7 +554,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:9a6535a3345e2dbe96de3d62792ed4be12929e25@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261223T190000Z
 DTEND:20261223T213000Z
 SUMMARY:Dune: Part Three
@@ -727,70 +574,87 @@ URL:https://www.kinoevent.ch/detail/125225/Dune%3A%20Part%20Three
 END:VEVENT
 BEGIN:VEVENT
 UID:9f884ccd10a6701cb6b38a57fb3e2422ef63cde4@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261224T153000Z
-DTEND:20261224T184700Z
+DTEND:20261224T184600Z
 SUMMARY:King
 LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
 DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Do 24.12.: Hindi gespr
- ochen mit englischen und deutschen Untertiteln\nFr 25.12:  Tamil gesproche
- n mit englischen Untertiteln\nSo 27.12: Hindi gesprochen mit englischen un
- d deutschen Untertiteln\nFSK 12 (Gewalt\, Selbstschädigung\, Bedrohung) 
- · 197 Min.\nShah Rukh Khan\, Suhana Khan und Deepika Padukone in einem Fi
- lm von Siddharth Anand\n\nEin erfahrener Mentor und sein Schüler machen s
- ich auf eine strapaziöse und gefährliche Reise auf. Sie durchqueren unwe
- gsames und feindseliges Terrain\, wo jeder Schritt eine neue Herausforderu
- ng darstellt.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpa
- ge?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=143200000
- 12ACVDDAK&performance=53D70000023ACVDDAK\nFilminfo: https://www.kinoevent.
- ch/detail/132119/King
+ ochen mit englischen und deutschen Untertiteln\nFr 25.12: Tamil gesprochen
+  mit englischen Untertiteln\nSo 27.12: Hindi gesprochen mit englischen und
+  deutschen Untertiteln\nFSK 12 (Gewalt\, Verletzung) · 196 Min.\nShah Ruk
+ h Khan\, Suhana Khan und Deepika Padukone in einem Film von Siddharth Anan
+ d\n\nEin erfahrener Mentor und sein Schüler machen sich auf eine strapazi
+ öse und gefährliche Reise auf. Sie durchqueren unwegsames und feindselig
+ es Terrain\, wo jeder Schritt eine neue Herausforderung darstellt.\n\nTick
+ ets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=70000000014
+ ACVDDAK&page=seatingplan&language=de&FilmID=14320000012ACVDDAK&performance
+ =53D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/132119/King
 URL:https://www.kinoevent.ch/detail/132119/King
 END:VEVENT
 BEGIN:VEVENT
 UID:a1c09de80477b930e8d34dcebe928994eca6455e@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261225T190000Z
-DTEND:20261225T221700Z
+DTEND:20261225T221600Z
 SUMMARY:King
 LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
 DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Do 24.12.: Hindi gespr
- ochen mit englischen und deutschen Untertiteln\nFr 25.12:  Tamil gesproche
- n mit englischen Untertiteln\nSo 27.12: Hindi gesprochen mit englischen un
- d deutschen Untertiteln\nFSK 12 (Gewalt\, Selbstschädigung\, Bedrohung) 
- · 197 Min.\nShah Rukh Khan\, Suhana Khan und Deepika Padukone in einem Fi
- lm von Siddharth Anand\n\nEin erfahrener Mentor und sein Schüler machen s
- ich auf eine strapaziöse und gefährliche Reise auf. Sie durchqueren unwe
- gsames und feindseliges Terrain\, wo jeder Schritt eine neue Herausforderu
- ng darstellt.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpa
- ge?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=143200000
- 12ACVDDAK&performance=63D70000023ACVDDAK\nFilminfo: https://www.kinoevent.
- ch/detail/132119/King
+ ochen mit englischen und deutschen Untertiteln\nFr 25.12: Tamil gesprochen
+  mit englischen Untertiteln\nSo 27.12: Hindi gesprochen mit englischen und
+  deutschen Untertiteln\nFSK 12 (Gewalt\, Verletzung) · 196 Min.\nShah Ruk
+ h Khan\, Suhana Khan und Deepika Padukone in einem Film von Siddharth Anan
+ d\n\nEin erfahrener Mentor und sein Schüler machen sich auf eine strapazi
+ öse und gefährliche Reise auf. Sie durchqueren unwegsames und feindselig
+ es Terrain\, wo jeder Schritt eine neue Herausforderung darstellt.\n\nTick
+ ets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=70000000014
+ ACVDDAK&page=seatingplan&language=de&FilmID=14320000012ACVDDAK&performance
+ =63D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/132119/King
 URL:https://www.kinoevent.ch/detail/132119/King
 END:VEVENT
 BEGIN:VEVENT
 UID:f7e1440c0e8848aa512b9e58ad56faca48e610d7@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20261227T153000Z
-DTEND:20261227T184700Z
+DTEND:20261227T184600Z
 SUMMARY:King
 LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
 DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Do 24.12.: Hindi gespr
- ochen mit englischen und deutschen Untertiteln\nFr 25.12:  Tamil gesproche
- n mit englischen Untertiteln\nSo 27.12: Hindi gesprochen mit englischen un
- d deutschen Untertiteln\nFSK 12 (Gewalt\, Selbstschädigung\, Bedrohung) 
- · 197 Min.\nShah Rukh Khan\, Suhana Khan und Deepika Padukone in einem Fi
- lm von Siddharth Anand\n\nEin erfahrener Mentor und sein Schüler machen s
- ich auf eine strapaziöse und gefährliche Reise auf. Sie durchqueren unwe
- gsames und feindseliges Terrain\, wo jeder Schritt eine neue Herausforderu
- ng darstellt.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/landingpa
- ge?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=143200000
- 12ACVDDAK&performance=73D70000023ACVDDAK\nFilminfo: https://www.kinoevent.
- ch/detail/132119/King
+ ochen mit englischen und deutschen Untertiteln\nFr 25.12: Tamil gesprochen
+  mit englischen Untertiteln\nSo 27.12: Hindi gesprochen mit englischen und
+  deutschen Untertiteln\nFSK 12 (Gewalt\, Verletzung) · 196 Min.\nShah Ruk
+ h Khan\, Suhana Khan und Deepika Padukone in einem Film von Siddharth Anan
+ d\n\nEin erfahrener Mentor und sein Schüler machen sich auf eine strapazi
+ öse und gefährliche Reise auf. Sie durchqueren unwegsames und feindselig
+ es Terrain\, wo jeder Schritt eine neue Herausforderung darstellt.\n\nTick
+ ets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=70000000014
+ ACVDDAK&page=seatingplan&language=de&FilmID=14320000012ACVDDAK&performance
+ =73D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/132119/King
 URL:https://www.kinoevent.ch/detail/132119/King
 END:VEVENT
 BEGIN:VEVENT
+UID:1037a6b083681d6ffab1cfcacefc252d6b6b32f4@kino-ics
+DTSTAMP:20261220T050002Z
+DTSTART:20270113T191500Z
+DTEND:20270113T211500Z
+SUMMARY:Eternal Sunshine of the Spotless Mind [The Ones we Love]
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:⭐ Besonderheit: Teil der Filmreihe «The Ones we Love»\nOrt:
+  Kinobar Leuzinger\nSprache/Version: Englisch gesprochen - deutsche Untert
+ ite\nFSK 14\n\nWer kennt ihn nicht\, den Schmerz\, wenn große Gefühle zu
+  Ende gehen? Joel will mit endlich Ordnung in sein Leben bringen und seine
+  verflossene Liebe Clementine vergessen\, die ihm immer noch so viel Kopfz
+ erbrechen bereitet.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/lan
+ dingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=243
+ 20000012ACVDDAK&performance=93D70000023ACVDDAK\nFilminfo: https://www.kino
+ event.ch/detail/53481/Eternal%20Sunshine%20of%20the%20Spotless%20Mind
+URL:https://www.kinoevent.ch/detail/53481/Eternal%20Sunshine%20of%20the%20S
+ potless%20Mind
+CATEGORIES:The Ones we Love
+END:VEVENT
+BEGIN:VEVENT
 UID:ccf340ab02177f7d33f0b27402bc3dc7b2216b05@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270116T160000Z
 DTEND:20270116T173000Z
 SUMMARY:König Armon - Zwischen den Kämpfen
@@ -809,7 +673,7 @@ URL:https://www.kinoevent.ch/detail/131451/K%C3%B6nig%20Armon%20-%20Zwische
 END:VEVENT
 BEGIN:VEVENT
 UID:b237a5a955fc1bee115e3aa1132456d18fd1aabd@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270116T191500Z
 DTEND:20270116T204500Z
 SUMMARY:König Armon - Zwischen den Kämpfen
@@ -828,7 +692,7 @@ URL:https://www.kinoevent.ch/detail/131451/K%C3%B6nig%20Armon%20-%20Zwische
 END:VEVENT
 BEGIN:VEVENT
 UID:92036061bad540f4a7ed1143e6f379f8d376fe8e@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270127T184500Z
 DTEND:20270127T203700Z
 SUMMARY:Komplizinnen - Vernunft ist keine Lösung
@@ -849,7 +713,7 @@ URL:https://www.kinoevent.ch/detail/125238/Komplizinnen%20-%20Vernunft%20is
 END:VEVENT
 BEGIN:VEVENT
 UID:bedd10db798779f0291ec9a898585934c7d9ef3f@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270203T164500Z
 DTEND:20270203T223500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Götterdämmerung
@@ -868,8 +732,28 @@ URL:https://www.kinoevent.ch/detail/128867/RBO%20Live%202026-27%3A%20The%20
  Royal%20Opera%20G%C3%B6tterd%C3%A4mmerung
 END:VEVENT
 BEGIN:VEVENT
+UID:0c044e8d1a9728379c7a0916ae02c62aebb4ab3a@kino-ics
+DTSTAMP:20261220T050002Z
+DTSTART:20270210T191500Z
+DTEND:20270210T211200Z
+SUMMARY:Blade Runner [The Ones we Love]
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:⭐ Besonderheit: Teil der Filmreihe «The Ones we Love»\nOrt:
+  Kinobar Leuzinger\nSprache/Version: FINAL CUT VERSION\nEnglisch gesproche
+ n - deutsche Untertitel\nFSK 12 · 117 Min.\nHarrison Ford\, Rutger Hauer\
+ , Sean Young\, Regie: Ridley Scott\n\nDeckard ist ein Blade Runner\, ein C
+ op in der Zukunft\, dessen Spezialität die Jagd auf Replikanten ist. Eige
+ ntlich will er sich aus diesem Geschäft zurückziehen\, doch ein letzter 
+ Auftrag fordert seinen Einsatz...\n\nTickets: https://iframe.ticketshop.ki
+ noevent.ch/landingpage?center=70000000014ACVDDAK&page=seatingplan&language
+ =de&FilmID=34320000012ACVDDAK&performance=A3D70000023ACVDDAK\nFilminfo: ht
+ tps://www.kinoevent.ch/detail/32032/Blade%20Runner
+URL:https://www.kinoevent.ch/detail/32032/Blade%20Runner
+CATEGORIES:The Ones we Love
+END:VEVENT
+BEGIN:VEVENT
 UID:24e9b0ec251e1e95864d1059b7f2066ffd5e4f16@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270223T184500Z
 DTEND:20270223T221500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Cosi fan tutte
@@ -890,7 +774,7 @@ URL:https://www.kinoevent.ch/detail/128868/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:0ec56853aec713f9597a1cf85350e13e1d1a4b8c@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270323T183000Z
 DTEND:20270323T203000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Alice im Wunderland
@@ -910,7 +794,7 @@ URL:https://www.kinoevent.ch/detail/129048/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:ec593d140c6fb8d23a2a106778dc9c6611662109@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270330T123000Z
 DTEND:20270330T160000Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Cosi fan tutte
@@ -931,7 +815,7 @@ URL:https://www.kinoevent.ch/detail/128868/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:cf5a5beba03b8d3a57ca0c36da3c50685057ae7b@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270413T123000Z
 DTEND:20270413T143000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Alice im Wunderland
@@ -951,7 +835,7 @@ URL:https://www.kinoevent.ch/detail/129048/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:766c83766210f5dfd4d579f2f5a90f2d3f7d806f@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270422T181500Z
 DTEND:20270422T201500Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Schwanensee
@@ -971,7 +855,7 @@ URL:https://www.kinoevent.ch/detail/129049/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:cca34b14f0063784519b4acb2041b8eba0a5c104@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270505T180000Z
 DTEND:20270505T211500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Tosca
@@ -992,7 +876,7 @@ URL:https://www.kinoevent.ch/detail/93865/RBO%20Live%202026-27%3A%20The%20R
 END:VEVENT
 BEGIN:VEVENT
 UID:8cdd94178792d1de73a51ece14bd7153effb7789@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270518T123000Z
 DTEND:20270518T143000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Schwanensee
@@ -1012,7 +896,7 @@ URL:https://www.kinoevent.ch/detail/129049/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:e5b1dd5287d995d45e06572fbcbf417ab5663029@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270525T173000Z
 DTEND:20270525T200000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Romeo und Julia
@@ -1032,7 +916,7 @@ URL:https://www.kinoevent.ch/detail/126150/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:82891884f82a190f5060354b38a192937ff0ad4a@kino-ics
-DTSTAMP:20261219T050001Z
+DTSTAMP:20261220T050002Z
 DTSTART:20270608T123000Z
 DTEND:20270608T154500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Tosca

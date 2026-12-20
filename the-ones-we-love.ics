@@ -8,4 +8,44 @@ X-WR-CALDESC:Nur die Filmreihe The Ones we Love (Kinoevent Rapperswil)
 X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:1037a6b083681d6ffab1cfcacefc252d6b6b32f4@kino-ics
+DTSTAMP:20261220T050002Z
+DTSTART:20270113T191500Z
+DTEND:20270113T211500Z
+SUMMARY:Eternal Sunshine of the Spotless Mind [The Ones we Love]
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:⭐ Besonderheit: Teil der Filmreihe «The Ones we Love»\nOrt:
+  Kinobar Leuzinger\nSprache/Version: Englisch gesprochen - deutsche Untert
+ ite\nFSK 14\n\nWer kennt ihn nicht\, den Schmerz\, wenn große Gefühle zu
+  Ende gehen? Joel will mit endlich Ordnung in sein Leben bringen und seine
+  verflossene Liebe Clementine vergessen\, die ihm immer noch so viel Kopfz
+ erbrechen bereitet.\n\nTickets: https://iframe.ticketshop.kinoevent.ch/lan
+ dingpage?center=70000000014ACVDDAK&page=seatingplan&language=de&FilmID=243
+ 20000012ACVDDAK&performance=93D70000023ACVDDAK\nFilminfo: https://www.kino
+ event.ch/detail/53481/Eternal%20Sunshine%20of%20the%20Spotless%20Mind
+URL:https://www.kinoevent.ch/detail/53481/Eternal%20Sunshine%20of%20the%20S
+ potless%20Mind
+CATEGORIES:The Ones we Love
+END:VEVENT
+BEGIN:VEVENT
+UID:0c044e8d1a9728379c7a0916ae02c62aebb4ab3a@kino-ics
+DTSTAMP:20261220T050002Z
+DTSTART:20270210T191500Z
+DTEND:20270210T211200Z
+SUMMARY:Blade Runner [The Ones we Love]
+LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
+DESCRIPTION:⭐ Besonderheit: Teil der Filmreihe «The Ones we Love»\nOrt:
+  Kinobar Leuzinger\nSprache/Version: FINAL CUT VERSION\nEnglisch gesproche
+ n - deutsche Untertitel\nFSK 12 · 117 Min.\nHarrison Ford\, Rutger Hauer\
+ , Sean Young\, Regie: Ridley Scott\n\nDeckard ist ein Blade Runner\, ein C
+ op in der Zukunft\, dessen Spezialität die Jagd auf Replikanten ist. Eige
+ ntlich will er sich aus diesem Geschäft zurückziehen\, doch ein letzter 
+ Auftrag fordert seinen Einsatz...\n\nTickets: https://iframe.ticketshop.ki
+ noevent.ch/landingpage?center=70000000014ACVDDAK&page=seatingplan&language
+ =de&FilmID=34320000012ACVDDAK&performance=A3D70000023ACVDDAK\nFilminfo: ht
+ tps://www.kinoevent.ch/detail/32032/Blade%20Runner
+URL:https://www.kinoevent.ch/detail/32032/Blade%20Runner
+CATEGORIES:The Ones we Love
+END:VEVENT
 END:VCALENDAR
