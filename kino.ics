@@ -10,125 +10,8 @@ X-WR-TIMEZONE:Europe/Zurich
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:01acbb58d4e1890b5bbfc80d5c30e3d3b03841eb@kino-ics
-DTSTAMP:20270101T050001Z
-DTSTART:20270101T123000Z
-DTEND:20270101T134100Z
-SUMMARY:Das Neinhorn
-LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
- K 0 · 71 Min.\nOliver Kalkofe\, Elisabeth Kling und Johanna Kling in eine
- m Film von Marc-Uwe Kling\, Johannes Weiland\, Michael Sieber\n\nDas NEINh
- orn hat genug von der rosaroten Zuckerwatteweltmacht seines Herzwalds und 
- sagt einfach Nein. Auf dem Weg nach Nirgends gewinnt es den schwerhörigen
-  WASbär und den gleichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTic
- kets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=7000000001
- 4ACVDDAK&page=seatingplan&language=de&FilmID=54320000012ACVDDAK&performanc
- e=76D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/127819/Das
- %20Neinhorn
-URL:https://www.kinoevent.ch/detail/127819/Das%20Neinhorn
-END:VEVENT
-BEGIN:VEVENT
-UID:3fc88e9b528bab81cfe86fbd08e0c41900d6cf0d@kino-ics
-DTSTAMP:20270101T050001Z
-DTSTART:20270101T143000Z
-DTEND:20270101T155700Z
-SUMMARY:Asterix und das Königreich Nubien
-LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
- K 6 · 87 Min.\nChristian Clavier\, Francois-Xavier Demaison und Eye Haida
- ra in einem Film von Alexandre Heboyan\n\nEin Missgeschick verwandelt die 
- Dorfbewohner in Kinder und raubt ihnen ihre Kraft. Druide Miraculix brauch
- t eine Zutat aus dem fernen Nubien\, weshalb Asterix und Obelix zu…\n\nT
- ickets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=70000000
- 014ACVDDAK&page=seatingplan&language=de&FilmID=93320000012ACVDDAK&performa
- nce=86D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/123877/A
- sterix%20und%20das%20K%C3%B6nigreich%20Nubien
-URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
- reich%20Nubien
-END:VEVENT
-BEGIN:VEVENT
-UID:ddf585d05df3a44c1e13f9bfd8b1c8a7024aa4aa@kino-ics
-DTSTAMP:20270101T050001Z
-DTSTART:20270101T163000Z
-DTEND:20270101T183100Z
-SUMMARY:Jumanji: Open World
-LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
- K 10 (Gewalt\, Bedrohung) · 121 Min.\nDwayne Johnson\, Jack Black und Kar
- en Gillan in einem Film von Jake Kasdan\n\nDie Freunde Spencer\, Martha\, 
- Fridge und Bethany erleben ein neues Jumanji-Abenteuer: Diesmal reisen die
-  Spielfiguren in die reale Welt. Dr. Bravestone\, Professor Oberon\, Mouse
-  und Ruby Roundhouse sorgen für Chaos.\n\nTickets: https://iframe.tickets
- hop.kinoevent.ch/landingpage?center=70000000014ACVDDAK&page=seatingplan&la
- nguage=de&FilmID=44320000012ACVDDAK&performance=96D70000023ACVDDAK\nFilmin
- fo: https://www.kinoevent.ch/detail/116454/Jumanji%3A%20Open%20World
-URL:https://www.kinoevent.ch/detail/116454/Jumanji%3A%20Open%20World
-END:VEVENT
-BEGIN:VEVENT
-UID:c287782608d7e9617da0fb036c3201db76573e73@kino-ics
-DTSTAMP:20270101T050001Z
-DTSTART:20270101T164500Z
-DTEND:20270101T183200Z
-SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
- nd Amir
-LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 6 (b
- elastende Szenen) · 107 Min.\nKatharina Thalbach\, Bardo Böhlefeld und U
- lrike Kriener in einem Film von Helena Hufnagel\n\nDer 31-jährige schwule
-  Geflüchtete Amir aus dem Iran zieht mit der 101-jährigen Berlinerin Agn
- es zusammen\, die kein Seniorenheim will\, aber Alltagshilfe braucht. Aus 
- der ungewöhnlichen Wohngemeinschaft wird eine tiefe\n\nTickets: https://i
- frame.ticketshop.kinoevent.ch/landingpage?center=80000000014ACVDDAK&page=s
- eatingplan&language=de&FilmID=A2320000012ACVDDAK&performance=A7D70000023AC
- VDDAK\nFilminfo: https://www.kinoevent.ch/detail/128122/Lieblingsmenschen%
- 20-%20Die%20au%C3%9Fergew%C3%B6hnliche%20Freundschaft%20von%20Agnes%20und%
- 20Amir
-URL:https://www.kinoevent.ch/detail/128122/Lieblingsmenschen%20-%20Die%20au
- %C3%9Fergew%C3%B6hnliche%20Freundschaft%20von%20Agnes%20und%20Amir
-END:VEVENT
-BEGIN:VEVENT
-UID:bca50cf1622a5c24be972b41cb3b6e6856383806@kino-ics
-DTSTAMP:20270101T050001Z
-DTSTART:20270101T190000Z
-DTEND:20270101T213000Z
-SUMMARY:Avengers: Doomsday
-LOCATION:Kinobar Leuzinger\, Obere Bahnhofstrasse 46\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Kinobar Leuzinger\nSprache/Version: Deutsch gesprochen\nFS
- K 12 (Gewalt\, Bedrohung) · 150 Min.\nRobert Downey Jr.\, Chris Evans und
-  Chris Hemsworth in einem Film von Joe Russo\, Anthony Russo\n\nDoctor Doo
- m (Robert Downey Jr.) nutzt eine kosmische Krise im Multiversum für seine
-  finsteren Pläne. Um ihn zu stoppen\, verbünden sich Helden aus drei Uni
- versen\, müssen zuvor jedoch ihre eigenen Differenzen überwinden.\n\nTic
- kets: https://iframe.ticketshop.kinoevent.ch/landingpage?center=7000000001
- 4ACVDDAK&page=seatingplan&language=de&FilmID=72320000012ACVDDAK&performanc
- e=A6D70000023ACVDDAK\nFilminfo: https://www.kinoevent.ch/detail/102551/Ave
- ngers%3A%20Doomsday
-URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
-END:VEVENT
-BEGIN:VEVENT
-UID:516a434e351caa7281bad74ec01561cde688f4ea@kino-ics
-DTSTAMP:20270101T050001Z
-DTSTART:20270101T190000Z
-DTEND:20270101T213000Z
-SUMMARY:Dune: Part Three
-LOCATION:Schlosskino\, Fischmarktstrasse 4\, 8640 Rapperswil SG
-DESCRIPTION:Ort: Schlosskino\nSprache/Version: Deutsch gesprochen\nFSK 12 (
- Gewalt) · 150 Min.\nTimothee Chalamet\, Zendaya und Jason Momoa in einem 
- Film von Denis Villeneuve\n\nZwei Jahrzehnte nach seinem Machtantritt herr
- scht Paul Atreides als skrupelloser Imperator. Doch alte Verbündete kehre
- n zurück\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schat
- ten. Zwischen Visionen des Untergangs und der Rückkehr seiner verlorenen 
- Liebe muss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://i
- frame.ticketshop.kinoevent.ch/landingpage?center=80000000014ACVDDAK&page=s
- eatingplan&language=de&FilmID=C3320000012ACVDDAK&performance=B7D70000023AC
- VDDAK\nFilminfo: https://www.kinoevent.ch/detail/125225/Dune%3A%20Part%20T
- hree
-URL:https://www.kinoevent.ch/detail/125225/Dune%3A%20Part%20Three
-END:VEVENT
-BEGIN:VEVENT
 UID:548ef46f37164da6b458d5a5ec3688318320f9b7@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270102T123000Z
 DTEND:20270102T134100Z
 SUMMARY:Das Neinhorn
@@ -147,7 +30,7 @@ URL:https://www.kinoevent.ch/detail/127819/Das%20Neinhorn
 END:VEVENT
 BEGIN:VEVENT
 UID:c08b93cef3108ff5d55a616aa37838efb6f10b15@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270102T123000Z
 DTEND:20270102T140800Z
 SUMMARY:Angry Birds 3 - Der Film
@@ -166,7 +49,7 @@ URL:https://www.kinoevent.ch/detail/125228/Angry%20Birds%203%20-%20Der%20Fi
 END:VEVENT
 BEGIN:VEVENT
 UID:2de52c31fdf16cb7d706c5f94e0f276064353f17@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270102T143000Z
 DTEND:20270102T155700Z
 SUMMARY:Asterix und das Königreich Nubien
@@ -185,7 +68,7 @@ URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
 END:VEVENT
 BEGIN:VEVENT
 UID:b331860768d00a41dc74ff43310cccde89c4d03e@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270102T143000Z
 DTEND:20270102T161300Z
 SUMMARY:Wie Verhext
@@ -204,7 +87,7 @@ URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
 END:VEVENT
 BEGIN:VEVENT
 UID:14406e6fdc0db5413fe1e7919823e49290bb6556@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270102T163000Z
 DTEND:20270102T183100Z
 SUMMARY:Jumanji: Open World
@@ -222,7 +105,7 @@ URL:https://www.kinoevent.ch/detail/116454/Jumanji%3A%20Open%20World
 END:VEVENT
 BEGIN:VEVENT
 UID:c98fb111c37ee4a812ec42c9e408b1bf15ab8292@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270102T164500Z
 DTEND:20270102T183200Z
 SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
@@ -244,7 +127,7 @@ URL:https://www.kinoevent.ch/detail/128122/Lieblingsmenschen%20-%20Die%20au
 END:VEVENT
 BEGIN:VEVENT
 UID:557b0a5d0d0dd6138b65cc209147073c13e1e6dd@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270102T190000Z
 DTEND:20270102T213000Z
 SUMMARY:Avengers: Doomsday
@@ -263,7 +146,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:5e17114fdb3114ff94074602a804fa956a41af14@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270102T190000Z
 DTEND:20270102T213000Z
 SUMMARY:Dune: Part Three
@@ -283,7 +166,7 @@ URL:https://www.kinoevent.ch/detail/125225/Dune%3A%20Part%20Three
 END:VEVENT
 BEGIN:VEVENT
 UID:71f22967a77d6d8dcde8468cd2adc1f6e12d42ff@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270103T093000Z
 DTEND:20270103T124600Z
 SUMMARY:King
@@ -303,7 +186,7 @@ URL:https://www.kinoevent.ch/detail/132119/King
 END:VEVENT
 BEGIN:VEVENT
 UID:89c05704371f5f14cd7640c4f9c8efbbe23f8461@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270103T123000Z
 DTEND:20270103T140800Z
 SUMMARY:Angry Birds 3 - Der Film
@@ -322,7 +205,7 @@ URL:https://www.kinoevent.ch/detail/125228/Angry%20Birds%203%20-%20Der%20Fi
 END:VEVENT
 BEGIN:VEVENT
 UID:f76f5bd51a7ed0199f192fcccbf4e393f9dc943c@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270103T131500Z
 DTEND:20270103T142600Z
 SUMMARY:Das Neinhorn
@@ -341,7 +224,7 @@ URL:https://www.kinoevent.ch/detail/127819/Das%20Neinhorn
 END:VEVENT
 BEGIN:VEVENT
 UID:a0998c38ac810488d6b86c121e4cfe370fe84c00@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270103T143000Z
 DTEND:20270103T161300Z
 SUMMARY:Wie Verhext
@@ -360,7 +243,7 @@ URL:https://www.kinoevent.ch/detail/125221/Wie%20Verhext
 END:VEVENT
 BEGIN:VEVENT
 UID:52eeec3319895d33fbd6c5a4849feb26190efe1b@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270103T150000Z
 DTEND:20270103T170100Z
 SUMMARY:Jumanji: Open World
@@ -378,7 +261,7 @@ URL:https://www.kinoevent.ch/detail/116454/Jumanji%3A%20Open%20World
 END:VEVENT
 BEGIN:VEVENT
 UID:19bb2e63d913e55f2bd060ef0f2818a0f3416d3a@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270103T164500Z
 DTEND:20270103T191500Z
 SUMMARY:Dune: Part Three
@@ -398,7 +281,7 @@ URL:https://www.kinoevent.ch/detail/125225/Dune%3A%20Part%20Three
 END:VEVENT
 BEGIN:VEVENT
 UID:a7d389288dccccff0be838f98d5893d3d5cdb7f5@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270103T173000Z
 DTEND:20270103T204600Z
 SUMMARY:King
@@ -418,7 +301,7 @@ URL:https://www.kinoevent.ch/detail/132119/King
 END:VEVENT
 BEGIN:VEVENT
 UID:8e7f997a0fa895b67e7515b50b061dc605301c99@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270104T190000Z
 DTEND:20270104T213000Z
 SUMMARY:Avengers: Doomsday
@@ -437,7 +320,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:46bfd4bf16140e5febc476f04bf13c46a145b3e5@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270105T140000Z
 DTEND:20270105T152400Z
 SUMMARY:Derborance - Die Zeit der Tiere
@@ -461,7 +344,7 @@ URL:https://www.kinoevent.ch/detail/133603/Derborance%20-%20Die%20Zeit%20de
 END:VEVENT
 BEGIN:VEVENT
 UID:174ecc07d9162eafd86b0b97569bfe62c5450100@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270105T180000Z
 DTEND:20270105T192400Z
 SUMMARY:Derborance - Die Zeit der Tiere
@@ -485,7 +368,7 @@ URL:https://www.kinoevent.ch/detail/133603/Derborance%20-%20Die%20Zeit%20de
 END:VEVENT
 BEGIN:VEVENT
 UID:a8812161597a112f865246ff4b15a20c4e76a820@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270105T190000Z
 DTEND:20270105T213000Z
 SUMMARY:Dune: Part Three
@@ -503,7 +386,7 @@ URL:https://www.kinoevent.ch/detail/125226/Dune%3A%20Part%20Three
 END:VEVENT
 BEGIN:VEVENT
 UID:58df87a71d1cbd710f7cb13d0b2362667ae2f39d@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270106T123000Z
 DTEND:20270106T134100Z
 SUMMARY:Das Neinhorn
@@ -522,7 +405,7 @@ URL:https://www.kinoevent.ch/detail/127819/Das%20Neinhorn
 END:VEVENT
 BEGIN:VEVENT
 UID:7509f27daba2ef54b864ee8aeb45b2a76c58e68a@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270106T143000Z
 DTEND:20270106T155700Z
 SUMMARY:Asterix und das Königreich Nubien
@@ -541,7 +424,7 @@ URL:https://www.kinoevent.ch/detail/123877/Asterix%20und%20das%20K%C3%B6nig
 END:VEVENT
 BEGIN:VEVENT
 UID:382e332445cdc3030ebb361a959bea597b74d804@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270106T150000Z
 DTEND:20270106T163800Z
 SUMMARY:Angry Birds 3 - Der Film
@@ -560,7 +443,7 @@ URL:https://www.kinoevent.ch/detail/125228/Angry%20Birds%203%20-%20Der%20Fi
 END:VEVENT
 BEGIN:VEVENT
 UID:e256b4e7e4af6b956207e230203daeaa8740d8d4@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270106T163000Z
 DTEND:20270106T190000Z
 SUMMARY:Avengers: Doomsday
@@ -579,7 +462,7 @@ URL:https://www.kinoevent.ch/detail/102551/Avengers%3A%20Doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:08e563b2ddf0ce11292eec5b38834471986ebe06@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270106T170000Z
 DTEND:20270106T195400Z
 SUMMARY:You Can See Everything
@@ -599,7 +482,7 @@ URL:https://www.kinoevent.ch/detail/132445/You%20Can%20See%20Everything
 END:VEVENT
 BEGIN:VEVENT
 UID:e65a7471d61944ffbd8665ebcc5bfa384f4c4636@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270106T193000Z
 DTEND:20270106T213100Z
 SUMMARY:Jumanji: Open World
@@ -617,7 +500,7 @@ URL:https://www.kinoevent.ch/detail/116454/Jumanji%3A%20Open%20World
 END:VEVENT
 BEGIN:VEVENT
 UID:5fad6ad5adf61996294168fa7132970267c7b4fe@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270112T180000Z
 DTEND:20270112T194700Z
 SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
@@ -639,7 +522,7 @@ URL:https://www.kinoevent.ch/detail/133778/Lieblingsmenschen%20-%20Die%20au
 END:VEVENT
 BEGIN:VEVENT
 UID:1037a6b083681d6ffab1cfcacefc252d6b6b32f4@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270113T191500Z
 DTEND:20270113T211500Z
 SUMMARY:Eternal Sunshine of the Spotless Mind [The Ones we Love]
@@ -659,7 +542,7 @@ CATEGORIES:The Ones we Love
 END:VEVENT
 BEGIN:VEVENT
 UID:ccf340ab02177f7d33f0b27402bc3dc7b2216b05@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270116T160000Z
 DTEND:20270116T173000Z
 SUMMARY:König Armon - Zwischen den Kämpfen
@@ -678,7 +561,7 @@ URL:https://www.kinoevent.ch/detail/131451/K%C3%B6nig%20Armon%20-%20Zwische
 END:VEVENT
 BEGIN:VEVENT
 UID:b237a5a955fc1bee115e3aa1132456d18fd1aabd@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270116T191500Z
 DTEND:20270116T204500Z
 SUMMARY:König Armon - Zwischen den Kämpfen
@@ -697,7 +580,7 @@ URL:https://www.kinoevent.ch/detail/131451/K%C3%B6nig%20Armon%20-%20Zwische
 END:VEVENT
 BEGIN:VEVENT
 UID:92036061bad540f4a7ed1143e6f379f8d376fe8e@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270127T184500Z
 DTEND:20270127T203700Z
 SUMMARY:Komplizinnen - Vernunft ist keine Lösung
@@ -718,7 +601,7 @@ URL:https://www.kinoevent.ch/detail/125238/Komplizinnen%20-%20Vernunft%20is
 END:VEVENT
 BEGIN:VEVENT
 UID:bedd10db798779f0291ec9a898585934c7d9ef3f@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270203T164500Z
 DTEND:20270203T223500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Götterdämmerung
@@ -738,7 +621,7 @@ URL:https://www.kinoevent.ch/detail/128867/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:0c044e8d1a9728379c7a0916ae02c62aebb4ab3a@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270210T191500Z
 DTEND:20270210T211200Z
 SUMMARY:Blade Runner [The Ones we Love]
@@ -758,7 +641,7 @@ CATEGORIES:The Ones we Love
 END:VEVENT
 BEGIN:VEVENT
 UID:24e9b0ec251e1e95864d1059b7f2066ffd5e4f16@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270223T184500Z
 DTEND:20270223T221500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Cosi fan tutte
@@ -779,7 +662,7 @@ URL:https://www.kinoevent.ch/detail/128868/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:0ec56853aec713f9597a1cf85350e13e1d1a4b8c@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270323T183000Z
 DTEND:20270323T203000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Alice im Wunderland
@@ -799,7 +682,7 @@ URL:https://www.kinoevent.ch/detail/129048/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:ec593d140c6fb8d23a2a106778dc9c6611662109@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270330T123000Z
 DTEND:20270330T160000Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Cosi fan tutte
@@ -820,7 +703,7 @@ URL:https://www.kinoevent.ch/detail/128868/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:cf5a5beba03b8d3a57ca0c36da3c50685057ae7b@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270413T123000Z
 DTEND:20270413T143000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Alice im Wunderland
@@ -840,7 +723,7 @@ URL:https://www.kinoevent.ch/detail/129048/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:766c83766210f5dfd4d579f2f5a90f2d3f7d806f@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270422T181500Z
 DTEND:20270422T201500Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Schwanensee
@@ -860,7 +743,7 @@ URL:https://www.kinoevent.ch/detail/129049/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:cca34b14f0063784519b4acb2041b8eba0a5c104@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270505T180000Z
 DTEND:20270505T211500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Tosca
@@ -881,7 +764,7 @@ URL:https://www.kinoevent.ch/detail/93865/RBO%20Live%202026-27%3A%20The%20R
 END:VEVENT
 BEGIN:VEVENT
 UID:8cdd94178792d1de73a51ece14bd7153effb7789@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270518T123000Z
 DTEND:20270518T143000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Schwanensee
@@ -901,7 +784,7 @@ URL:https://www.kinoevent.ch/detail/129049/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:e5b1dd5287d995d45e06572fbcbf417ab5663029@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270525T173000Z
 DTEND:20270525T200000Z
 SUMMARY:RBO Live 2026-27: The Royal Ballet Romeo und Julia
@@ -921,7 +804,7 @@ URL:https://www.kinoevent.ch/detail/126150/RBO%20Live%202026-27%3A%20The%20
 END:VEVENT
 BEGIN:VEVENT
 UID:82891884f82a190f5060354b38a192937ff0ad4a@kino-ics
-DTSTAMP:20270101T050001Z
+DTSTAMP:20270102T050001Z
 DTSTART:20270608T123000Z
 DTEND:20270608T154500Z
 SUMMARY:RBO Live 2026-27: The Royal Opera Tosca
